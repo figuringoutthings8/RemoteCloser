@@ -1,0 +1,32 @@
+# Dependencies (none currently — the app is dependency-free)
+node_modules/
+
+# Build / dependency output
+dist/
+build/
+out/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local dev servers / temp
+.cache/
+.tmp/
+*.local
+
+# Environment / secrets (if ever added)
+.env
+.env.*
+!.env.example
