@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CloseCraft Academy — Remote &amp; High-Ticket Closing Training</title>
+<meta name="description" content="Interactive training platform for remote closers: curriculum, call simulator, script playbook, and performance analytics." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0f14'/%3E%3Cpath d='M22 11a8 8 0 1 0 0 10' fill='none' stroke='%2334d399' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css?v=12" />
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Primary">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="8" fill="var(--panel-3)"/><path d="M22 11a8 8 0 1 0 0 10" fill="none" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>CloseCraft</strong>
+        <small>Academy</small>
+      </span>
+    </div>
+
+    <nav class="nav" id="nav">
+      <button class="nav-item" data-route="dashboard" type="button">
+        <span class="nav-ico" aria-hidden="true">◫</span><span>Dashboard</span>
+      </button>
+      <button class="nav-item" data-route="curriculum" type="button">
+        <span class="nav-ico" aria-hidden="true">▤</span><span>Curriculum</span>
+        <span class="nav-count" id="nav-curriculum-count"></span>
+      </button>
+      <button class="nav-item" data-route="career" type="button">
+        <span class="nav-ico" aria-hidden="true">◈</span><span>Career Track</span>
+        <span class="nav-count" id="nav-career-count"></span>
+      </button>
+      <button class="nav-item" data-route="simulator" type="button">
+        <span class="nav-ico" aria-hidden="true">◉</span><span>Call Simulator</span>
+      </button>
+      <button class="nav-item" data-route="replab" type="button">
+        <span class="nav-ico" aria-hidden="true">✦</span><span>Rep Lab</span>
+      </button>
+      <button class="nav-item" data-route="playbook" type="button">
+        <span class="nav-ico" aria-hidden="true">✎</span><span>Playbook</span>
+      </button>
+      <button class="nav-item" data-route="analytics" type="button">
+        <span class="nav-ico" aria-hidden="true">▦</span><span>Analytics</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="streak-chip" id="sidebar-streak" title="Practice streak">
+        <span aria-hidden="true">🔥</span>
+        <div>
+          <strong id="streak-days">0</strong>
+          <small>day streak</small>
+        </div>
+      </div>
+      <p class="sidebar-note">Progress saves locally in this browser. No account needed.</p>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Toggle navigation">☰</button>
+      <div class="topbar-title">
+        <h1 id="page-title">Dashboard</h1>
+        <p id="page-sub" class="muted">Your training workspace</p>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-sm btn-ghost qj-trigger" id="qj-btn" type="button" aria-label="Quick jump — Ctrl or Cmd K" title="Quick jump — Ctrl/⌘+K">⌘K Jump</button>
+        <span class="pill" id="top-streak" title="Practice streak">🔥 0 days</span>
+        <button class="icon-btn" id="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle theme (light / dark)">◐</button>
+      </div>
+    </header>
+
+    <main class="view" id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<div class="qj-overlay" id="qj-overlay" hidden>
+  <div class="qj-modal" role="dialog" aria-modal="true" aria-label="Quick jump">
+    <input type="text" id="qj-input" placeholder="Jump to any lesson, scenario, or page…" autocomplete="off" spellcheck="false" />
+    <div class="qj-list" id="qj-list"></div>
+    <div class="qj-hint"><span>↑↓ browse</span><span>Enter open</span><span>Esc close</span><span>Ctrl/⌘ K</span></div>
+  </div>
+</div>
+
+<script src="content.js?v=12"></script>
+<script src="app.js?v=12"></script>
+</body>
+</html>
