@@ -1056,3 +1056,12 @@ svg.chart{ width:100%; height:auto; display:block; }
 
 /* Scroll smoothness for hash navigation */
 html { scroll-behavior: smooth; }
+
+/* conversation extras (do/dont/drill) for richer setter/closer conversations */
+.conv-extras { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.conv-extra { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.conv-extra strong { display: block; font-size: 12px; margin-bottom: 5px; }
+.conv-extra:nth-child(3) { grid-column: 1 / -1; }
+.conv-extra ul { margin: 0; padding-left: 18px; }
+.conv-extra li { font-size: 13px; line-height: 1.45; margin-bottom: 3px; }
+@media (max-width: 640px) { .conv-extras { grid-template-columns: 1fr; } }

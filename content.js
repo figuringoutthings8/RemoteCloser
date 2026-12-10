@@ -1240,7 +1240,629 @@ window.CC = (function () {
           ]
         }
       ]
-    }
+    },
+  /* ---------------- M9: Sales Psychology ---------------- */
+  {
+    id: "m9", n: 9,
+    title: "Sales Psychology",
+    desc: "The mental machinery behind every close: how buyers decide, why they stall, and the psychological levers that move a high-ticket commitment without pressure.",
+    lessons: [
+      {
+        id: "m9l1",
+        title: "How Buyers Actually Decide",
+        minutes: 10,
+        intro: "High-ticket buyers don't decide on logic alone — they decide emotionally and justify logically. Understanding the decision architecture is the foundation of every close.",
+        sections: [
+          { h: "The emotional decision, the logical justification", p: [
+            "Every high-ticket decision follows the same path: the buyer feels a pull (hope, fear, desire for status, relief from pain) long before they can articulate a reason. The logical case is built afterward — to the buyer's internal auditor, to their team, to their partner. Your job is to earn the emotional yes and then hand them the logical defense.",
+            "If you sell to logic first, you get resistance, comparison shopping, and stalls. If you reach the emotion first, the logic becomes your ally instead of your opponent. The curriculum's discovery work (M3) is what surfaces the emotional driver; this module is what leverages it."
+          ]},
+          { h: "The four emotional drivers of a yes", p: [
+            "<strong>Fear of loss</strong> — the cost of not changing is greater than the cost of committing. This is the most powerful close lever, but it must be grounded in the prospect's real numbers, not manufactured.",
+            "<strong>Desire for gain</strong> — a concrete, desirable future state. Powerful for growth-minded buyers, weaker for risk-averse ones.",
+            "<strong>Ego and status</strong> — looking smart, looking decisive, not being the one who got burned. Works especially well with competitive, status-conscious buyers.",
+            "<strong>Duty and obligation</strong> — doing right by their team, their family, their board. The quiet driver that closes mission-driven buyers."
+          ]},
+          { h: "The buyer's two selves", p: [
+            "Every buyer plays two roles internally: the <strong>seeker</strong> (wants the outcome, emotional, optimistic) and the <strong>auditor</strong> (protects the budget, logical, skeptical). A close that only satisfies the seeker gets enthusiasm and no signature. A close that only satisfies the auditor gets a polite no. You must earn both — the seeker with the emotional case, the auditor with the proof, structure, and risk controls.",
+            "When a prospect says 'I like it but…' the seeker has said yes and the auditor is raising the objection. That's why objection handling (M5) is about answering the auditor — the seeker is already on your side."
+          ]},
+          { h: "Decision fatigue and the close's real enemy", p: [
+            "Prospects don't stall because they're uninterested — they stall because deciding is exhausting. Every comparison, every internal conversation, every 'what if' drains the energy that could have carried the yes. Your close should <strong>reduce</strong> decision burden, never add to it. A single clear next step beats three options. A defined structure beats 'let's figure it out.'",
+            "The fastest way to lose a deal is to leave the prospect with more to think about. The fastest way to close one is to leave them with less."
+          ]},
+          { h: "Cognitive biases you can use ethically", p: [
+            "<strong>Anchoring:</strong> the first number in the conversation sets the reference. Open with value and cost-of-inaction before you open with price, so the price lands against a larger context.",
+            "<strong>Loss aversion:</strong> people feel losses ~2x more strongly than equivalent gains. Frame the cost of not acting as the primary comparison — grounded in their numbers.",
+            "<strong>Social proof:</strong> peers' outcomes shape what feels safe. Use specific, verifiable examples from their segment, never vague testimonials.",
+            "<strong>Commitment and consistency:</strong> small prior commitments make the next one easier. A trial, a reviewed recap, a booked second call — each small yes builds momentum toward the big one."
+          ]}
+        ],
+        takeaways: [
+          "Buyers decide emotionally and justify logically — earn the emotional yes, then arm the auditor.",
+          "Four emotional drivers: fear of loss, desire for gain, ego/status, duty. Diagnose which one is live before you close.",
+          "The seeker wants it; the auditor protects it. Both must be satisfied to sign.",
+          "Decision fatigue is the real stall cause — reduce the buyer's decision burden, never add to it.",
+          "Anchor on value before price; frame loss honestly; use specific social proof and small commitments."
+        ],
+        top: [
+          "Asked 'what would need to be true for this to be an easy yes?' — surfaces the emotional driver and the auditor's bar in one question.",
+          "Recapped the agreed emotional outcome before the numbers, so the logic supported the decision instead of driving it.",
+          "Used a prior small commitment to make the close feel like the natural next step, not a leap."
+        ],
+        rookie: [
+          "Pitched logic first and watched the prospect compare instead of commit.",
+          "Manufactured urgency that the buyer could smell — fake urgency backfires and kills trust.",
+          "Left the prospect with three options and a 'let's think about it' — the exact opposite of reducing decision burden."
+        ]
+      },
+      {
+        id: "m9l2",
+        title: "The Psychology of Stalls and 'Think About It'",
+        minutes: 8,
+        intro: "Stalls are not rejections — they are unresolved emotional or logical friction. Decoding what's actually underneath a stall is the difference between a deal that dies and one that resurrects.",
+        sections: [
+          { h: "A stall is a symptom, not a diagnosis", p: [
+            "'Let me think about it' is a protective response. The prospect feels something they can't yet name — a doubt, a fear, a conflict — and stalling buys time to resolve it. The stall itself contains no information; the <strong>specific</strong> thing underneath it does.",
+            "Your job is not to argue the prospect out of the stall. Your job is to make the stall specific enough to solve."
+          ]},
+          { h: "The five real reasons behind a stall", p: [
+            "<strong>Price, not worth it yet:</strong> the value case hasn't been quantified against their cost of inaction. Solution: their numbers, cost-of-inaction math.",
+            "<strong>Risk, afraid of being burned:</strong> a prior failure, a fear of commitment. Solution: structured trial, early checkpoints, bounded downside.",
+            "<strong>Timing, wrong moment:</strong> budget cycle, migration, quarter. Solution: restructure timing, not the deal — a trial, a later start, a conditional close.",
+            "<strong>Approval, someone not in the room:</strong> a partner, a boss, a team. Solution: equip the champion, bring the decision-maker in.",
+            "<strong>Fit, not sure it's right:</strong> genuine doubt about whether it solves the right problem. Solution: re-diagnose — the stall is telling you discovery was incomplete."
+          ]},
+          { h: "The decomposition question", p: [
+            "'When you imagine thinking it over, is it the total, the timing, the risk of it not working, or someone you need to talk to?' This one question converts a fog into a specific, solvable problem. Most prospects will name the real one on the second or third decomposition.",
+            "Never accept a vague stall. If it survives isolation, it's a real blocker — and a real blocker with a name is a real blocker you can address."
+          ]},
+          { h: "Re-engaging a stalled deal", p: [
+            "A stalled deal is not dead — it's paused. Re-engage with a <strong>reason</strong>, not a resend: a new data point, a structured trial, a time-window change, or a specific question. The re-engagement must make the reply about the prospect's situation, never about your need to close.",
+            "Follow the rule: one value-add, one clear action, one date. No 'just checking in' — that's pressure with no value, and it accelerates the no."
+          ]}
+        ],
+        takeaways: [
+          "Stalls are unresolved friction, not rejection — make them specific before you can solve them.",
+          "Five real stall causes: price, risk, timing, approval, fit — each has a distinct fix.",
+          "The decomposition question turns 'think about it' into a named, solvable objection.",
+          "Re-engage stalled deals with a reason and a value-add, never a resend or pressure."
+        ],
+        top: [
+          "Decomposed the stall in one question and addressed the named cause directly.",
+          "Re-engaged a stalled deal with new data and a specific question, not a 'just following up.'",
+          "Treated a stall as a diagnostic signal and re-ran discovery when fit was the real issue."
+        ],
+        rookie: [
+          "Accepted 'let me think about it' and scheduled a vague follow-up that guaranteed a no.",
+          "Re-sent the same proposal with a different subject line — no reason to reply.",
+          "Pressured a stalled prospect with urgency, converting a pause into a hard no."
+        ]
+      },
+      {
+        id: "m9l3",
+        title: "Reading the Room: Tone, Silence, and Buying Signals",
+        minutes: 9,
+        intro: "The prospect's tone, pacing, and silences carry more decision signal than their words. Learning to read them is what separates a reactive closer from one who steers.",
+        sections: [
+          { h: "Tone shifts are information", p: [
+            "When a prospect's tone sharpens, softens, or goes flat mid-call, something changed. A sudden sharpness often means a concern surfaced that they're working through. Flatness can mean disengagement or a guarded reaction. Naming the shift out loud — 'it sounds like something changed there' — invites disclosure before the mood hardens into a wall.",
+            "Tone shifts are the prospect telling you where the real objection is, often before they've articulated it. Read them, then ask."
+          ]},
+          { h: "The power of silence", p: [
+            "Silence after a price, a close question, or a label is the most informative pause in a call — and the one most closers destroy. The urge to fill it reads as doubt and hands the buyer time to formulate a no.",
+            "Hold five full seconds after a close question. The prospect either fills it with the real objection (which you can now handle) or with a softened yes. Either outcome is progress; only filling it yourself prevents both."
+          ]},
+          { h: "Buying signals to watch for", p: [
+            "<strong>Engagement signals:</strong> detailed questions, 'what if' scenarios, discussing internal logistics — the prospect is pictureing ownership. These are the strongest yes-indicators.",
+            "<strong>Ownership signals:</strong> 'how would we start,' 'what would the timeline look like,' 'my team would need to know' — the prospect is planning the implementation, which means the decision is being made.",
+            "<strong>Objection signals:</strong> a sharper tone, a sudden 'but,' a shift to a specific concern — not a rejection, but the auditor raising the real bar. Handle it and you're closer, not further.",
+            "<strong>Disengagement signals:</strong> short answers, 'I'm not sure,' topic drift — the emotional connection has broken. Re-earn it with a label and a calibrated question, or accept the call isn't ready."
+          ]},
+          { h: "Calibrated questions: asking without demanding", p: [
+            "'What would need to be true for this to be an easy yes?' and 'If we solved X, is there any reason not to start on the 15th?' are calibrated questions — they invite the prospect to define the criteria and the date in their own words. The prospect feels in control (so they don't resist) while giving you the exact objection map and close path.",
+            "Calibrated questions are the bridge between psychology and mechanics: they surface the emotional driver and the auditor's bar simultaneously."
+          ]}
+        ],
+        takeaways: [
+          "Tone shifts carry the real objection — name the shift, then ask, before it hardens.",
+          "Hold five seconds of silence after close questions and prices; filling it reads as doubt.",
+          "Engagement and ownership signals mean the decision is being made — don't fight it, guide it.",
+          "Calibrated questions let the prospect define the criteria and date in their own words."
+        ],
+        top: [
+          "Named a tone shift out loud and got the real objection before it became a wall.",
+          "Held the silence after a close question and let the prospect fill it with a yes.",
+          "Used calibrated questions to let the prospect define the close criteria and date."
+        ],
+        rookie: [
+          "Filled every silence, handing the buyer time and signaling doubt.",
+          "Ignored a tone shift and kept pitching into a hardening mood.",
+          "Asked flat yes/no close questions that the auditor could easily deflect."
+        ]
+      }
+    ]
+  },
+
+  /* ---------------- M10: Objection Handling Frameworks ---------------- */
+  {
+    id: "m10", n: 10,
+    title: "Objection Handling Frameworks",
+    desc: "Beyond the VIRC ladder — the full toolkit for decoding, isolating, and resolving objections, including when to pivot frameworks and how to handle the second objection.",
+    lessons: [
+      {
+        id: "m10l1",
+        title: "The VIRC Ladder and Its Limits",
+        minutes: 9,
+        intro: "Validate → Isolate → Reframe → Confirm is the foundation of objection handling. It works because it respects the prospect's concern before it answers it. Here's how to run it — and where it needs reinforcement.",
+        sections: [
+          { h: "Validate: earn the right to answer", p: [
+            "Validation is not agreement. It's acknowledging that the concern is legitimate before you touch it: 'That makes sense — $12,000 should be a real decision.' Skipping this step makes every answer feel like a rebuttal, and rebuttals trigger defensiveness, not resolution.",
+            "Validate fully, then pivot with 'and' or a pause — never 'but.' 'I hear you, and…' preserves the validation. 'I hear you, but…' erases it in the buyer's ear."
+          ]},
+          { h: "Isolate: find the real objection", p: [
+            "Most objections are proxies. 'Too expensive' might mean 'I can't justify it to my partner.' 'Not the right time' might mean 'I'm afraid of being burned.' Isolation asks which specific concern is underneath the surface one.",
+            "The isolation question: 'Is it the total, the timing, or whether it'll actually work?' — or any variant that breaks a vague objection into its solvable parts. The answer tells you which fix to apply."
+          ]},
+          { h: "Reframe: change the frame, not the fact", p: [
+            "You rarely change the prospect's facts — you change the comparison. A price objection reframes as a cost-of-inaction comparison: the number next to the cost of the problem it solves. A risk objection reframes as a bounded, structured experiment. A timing objection reframes as a structured start, not a delay.",
+            "The reframe must be grounded in the prospect's own numbers and situation. A reframe built on your assumptions is a pitch; a reframe built on their data is a partnership."
+          ]},
+          { h: "Confirm: lock the resolution", p: [
+            "After a reframe, confirm the objection is actually resolved before moving on: 'If we've handled the [named concern], are you comfortable moving forward?' If the prospect hesitates, the objection wasn't fully resolved — re-isolate and try again.",
+            "Confirming prevents the silent death: a prospect who agrees in the moment but carries the unresolved objection into the follow-up call, where it returns as a hard no."
+          ]},
+          { h: "Where VIRC needs reinforcement", p: [
+            "VIRC handles <strong>single</strong> objections well. It needs reinforcement for: <strong>stacked objections</strong> (handle each, then re-ask the close — the second objection is often the real one), <strong>comparison objections</strong> (get the rubric, win on the deciding dimension), and <strong>authority objections</strong> (equip the champion, bring the decision-maker in — see M5 and the setter/closer career units).",
+            "The discipline is: never assume handling one objection ends the objection phase. Re-confirm, and watch for the second one."
+          ]}
+        ],
+        takeaways: [
+          "Validate fully before answering — 'but' erases the validation; 'and' preserves it.",
+          "Isolate the real objection behind the proxy — the surface objection is rarely the real one.",
+          "Reframe by changing the comparison, grounded in the prospect's own numbers.",
+          "Confirm the resolution before moving on — an unresolved objection returns as a hard no.",
+          "VIRC handles single objections; reinforce it for stacked, comparison, and authority objections."
+        ],
+        top: [
+          "Validated the concern, isolated the real one, reframed on the prospect's numbers, then confirmed.",
+          "Re-asked the close after handling an objection and caught the second, real objection.",
+          "Never used 'but' after a validation — kept the prospect's concern respected throughout."
+        ],
+        rookie: [
+          "Rebuttted the objection immediately, triggering defensiveness instead of resolution.",
+          "Assumed handling one objection ended the objection phase and lost the deal to the second.",
+          "Reframed on assumptions instead of the prospect's data — read as a pitch, not a partnership."
+        ]
+      },
+      {
+        id: "m10l2",
+        title: "Framework Selection: Which Tool for Which Objection",
+        minutes: 8,
+        intro: "Not every objection fits the VIRC ladder cleanly. Knowing which framework to deploy — and when to switch — is what turns objection handling from reactive into strategic.",
+        sections: [
+          { h: "The framework map", p: [
+            "<strong>VIRC (Validate-Isolate-Reframe-Confirm):</strong> the default for most objections — price, timing, 'think about it,' vendor guilt, budget. Use it first, always.",
+            "<strong>Cost-of-Inaction math:</strong> for price and value objections. Quantify the prospect's current problem cost in their own numbers and compare it to the offer.",
+            "<strong>Trial / bounded experiment:</strong> for risk and commitment objections. Structure a measurable, reversible first step so the downside is contained.",
+            "<strong>Champion-equipment:</strong> for authority objections. Build the material your champion forwards to the decision-maker.",
+            "<strong>Comparison rubric:</strong> for 'we're looking at other options.' Get the rubric, then test both on the prospect's data."
+          ]},
+          { h: "Price objections: three distinct paths", p: [
+            "Price is never one objection — it's total, timing, or value-proof, each with a different fix. Isolate which one it is before you respond.",
+            "<strong>Total:</strong> cost-of-inaction math (the problem costs more than the program). <strong>Timing:</strong> structure the payment or a ramped start. <strong>Value-proof:</strong> quantify the result with their numbers, or offer a trial that proves it.",
+            "Discounting is almost never the right path — it confirms the price was a placeholder and teaches the buyer to negotiate."
+          ]},
+          { h: "Risk and commitment objections", p: [
+            "'I've been burned before' and 'I've never spent this much' are risk objections. The fix is structure, not reassurance. A structured trial with defined checkpoints, an up-front success metric, and a clean exit converts an abstract fear into a bounded, testable decision.",
+            "Reassurance ('you'll love it') doesn't resolve risk — it dismisses it. Structure resolves it. The prospect isn't afraid of the outcome; they're afraid of an unbounded commitment."
+          ]},
+          { h: "Authority and multi-buyer objections", p: [
+            "'I need to talk to my team' is rarely a no — it's an authority gap. The fix is champion-equipment: identify who the real buyer is, what they'll ask, and give your champion a forwardable one-pager that answers it.",
+            "Never bypass the champion to reach the decision-maker directly (it reads as going over their head), and never let the champion carry the sale alone. Bring the decision-maker into a scheduled call with the proof in hand."
+          ]},
+          { h: "When to pivot frameworks mid-call", p: [
+            "If isolation reveals the objection isn't what you assumed, pivot. If a reframe doesn't land, don't repeat it — try the framework that matches the real objection. The discipline is: <strong>diagnose before you deploy, and re-diagnose when the tool doesn't fit.</strong>",
+            "The second objection after the first is the most common pivot point. You handled objection A with VIRC; the prospect's tone shifts and introduces objection B. That's not failure — it's the deal revealing its real structure. Handle B with the framework that fits it."
+          ]}
+        ],
+        takeaways: [
+          "VIRC is the default; cost-of-inaction, trial, champion-equipment, and comparison-rubric are the reinforcements.",
+          "Price splits into total, timing, or value-proof — isolate which before responding; never default to discounting.",
+          "Risk objections need structure (trial, checkpoints, clean exit), not reassurance.",
+          "Authority objections need champion-equipment — never bypass the champion or leave them to carry the sale alone.",
+          "Re-diagnose when a framework doesn't fit; the second objection is the deal revealing its real structure."
+        ],
+        top: [
+          "Isolated the type of price objection and deployed the matching fix instead of discounting.",
+          "Built a structured trial that converted a risk objection from fear to a testable decision.",
+          "Equipped the champion with a forwardable one-pager instead of bypassing them.",
+          "Pivoted frameworks mid-call when the real objection revealed itself through a tone shift."
+        ],
+        rookie: [
+          "Discounted at the first price objection, confirming the price was negotiable.",
+          "Reassured a risk objection instead of structuring it — fear persists through reassurance.",
+          "Repeated the same reframe that didn't land, instead of re-diagnosing and pivoting.",
+          "Bypassed the champion to reach the decision-maker directly, damaging the relationship."
+        ]
+      },
+      {
+        id: "m10l3",
+        title: "The Second Objection: Handling Stacked Objections",
+        minutes: 8,
+        intro: "The most common way a deal dies is not the first objection — it's the second one that surfaces after you've handled the first. Mastering stacked objections is the difference between a close and a near-miss.",
+        sections: [
+          { h: "Why the second objection matters most", p: [
+            "Prospects often raise an objection they expect you to handle, then — once you've handled it — reveal the one they actually cared about. The first objection was a warm-up, a shield, or a test. The second is the real bar.",
+            "If you close after handling the first objection, you'll lose the deal to the second on the follow-up call, where you're not there to handle it. The discipline is to <strong>re-ask the close after every objection</strong> and stay alert for the next one."
+          ]},
+          { h: "The re-ask discipline", p: [
+            "After handling any objection, confirm the resolution and then re-engage the close: 'So with the [named concern] handled, is there anything else holding us back?' This does two things — it surfaces the next objection while you can still handle it, and it signals that you're not going to let the conversation drift."
+          ]},
+          { h: "Common stacked patterns", p: [
+            "<strong>Price then timing:</strong> you reframe the price with cost-of-inaction, and the prospect reveals the budget cycle is the real constraint. Fix: structure the timing (trial now, commitment at reset).",
+            "<strong>Trust then authority:</strong> you address credibility with specific proof, and the prospect reveals their CEO signs off. Fix: champion-equipment, a one-pager for the CEO.",
+            "<strong>Timing then risk:</strong> you address the timing, and the prospect reveals fear of the migration failing. Fix: a read-only trial that de-risks the timing.",
+            "<strong>Stall then budget:</strong> you decompose 'think about it,' and the real issue is budget structure. Fix: a ramped or restructured commitment."
+          ]},
+          { h: "The close after the last objection", p: [
+            "Once you've handled the sequence of objections and confirmed each is resolved, the close is the natural conclusion — not a separate ask. 'We've handled the price with the math, the timing with the structure, and your team with the one-pager — are you comfortable we start on the 15th?' The close summarizes the resolutions and invites the commitment on their terms."
+          ]},
+          { h: "Don't oversell the resolution", p: [
+            "After handling objections, don't pile on more value or features — the prospect has heard enough. The resolution itself is the moment. Confirm, re-ask, and close. Adding more after the resolutions dilutes the momentum you just built."
+          ]}
+        ],
+        takeaways: [
+          "The second objection is usually the real one — re-ask the close after every objection to catch it.",
+          "Re-ask discipline: 'with this handled, is anything else holding us back?' surfaces the next objection in real time.",
+          "Know the common stacked patterns and their combined fixes — price+timing, trust+authority, timing+risk, stall+budget.",
+          "Close by summarizing the resolved objections and inviting the commitment, not by re-pitching.",
+          "After resolutions, stop selling — confirm, re-ask, and close on the momentum you built."
+        ],
+        top: [
+          "Re-asked the close after each objection and caught the second, real one before it became a hard no.",
+          "Summarized the sequence of resolutions and invited the commitment on the prospect's terms.",
+          "Stopped selling after the objections were resolved, closing on the momentum instead of diluting it."
+        ],
+        rookie: [
+          "Closed after handling the first objection and lost the deal to the second on the follow-up.",
+          "Piled on more features after the resolutions, diluting the momentum.",
+          "Treated each objection in isolation instead of watching for the next one in the sequence."
+        ]
+      }
+    ]
+  },
+
+  /* ---------------- M11: Call Structures ---------------- */
+  {
+    id: "m11", n: 11,
+    title: "Call Structures",
+    desc: "Every call type has a structure. Mastering the arc of cold, discovery, demo, follow-up, and close calls turns improvisation into repeatable performance.",
+    lessons: [
+      {
+        id: "m11l1",
+        title: "The Call Arc: Opener, Discovery, Value, Close",
+        minutes: 9,
+        intro: "Every sales call has a predictable arc. Knowing the structure — and what to do in each phase — keeps you from improvising when you should be steering.",
+        sections: [
+          { h: "The universal four-phase arc", p: [
+            "<strong>1 · Opener (2 min):</strong> set the agenda, earn the next thirty seconds. State what will happen and when, and invite a redirect. 'Quick agenda — we'll cover where you are, what you need, and whether it's worth a real conversation. Anything you'd add?' The redirect is your first diagnostic.",
+            "<strong>2 · Discovery (the close happens here):</strong> ask, don't tell. Surface the emotional driver, the cost of the status quo, and the decision structure. Discovery that doesn't become a quantified problem doesn't close.",
+            "<strong>3 · Value / bridge (5 min):</strong> connect what you heard to what you do — in their terms, not your features. The bridge is the tailored offer: 'what I'd propose, given what you told me, is…'",
+            "<strong>4 · Close (3 min):</strong> confirm resolutions, re-ask, and book the next step. The close is not a separate pitch — it's the conclusion of the arc."
+          ]},
+          { h: "Time discipline per phase", p: [
+            "On a 30-minute discovery call: ~2 min opener, ~15 min discovery, ~5 min value/bridge, ~5 min close, ~3 min buffer. The temptation is to spend too long on the value/bridge (pitching) and starve discovery. Discovery is the close — protect its time aggressively.",
+            "If you're at 20 minutes and haven't quantified the problem, you're behind. Cut the value section short and get to the close, or book a second call."
+          ]},
+          { h: "The agenda is the first close tool", p: [
+            "An agenda earns the next thirty seconds by setting expectations — and the prospect's redirect, if any, is the first diagnostic you'll get. 'Anything you'd add to that?' tells you what they care about before you've asked a single question.",
+            "An agenda also protects you from the prospect steering the call into a pitch you weren't ready for. You control the structure, even when they control the topic."
+          ]},
+          { h: "Openers that earn, not pressure", p: [
+            "Open with relevance, not a feature. Reference something specific from their situation (their intake, their industry, a public move they made). Relevance proves you prepared and buys listening credibility — the foundation of everything that follows.",
+            "Avoid feature openers ('let me show you our platform') and stat openers ('our clients see 40% lift') — both are pitches before diagnosis, and both trigger the auditor's guard."
+          ]}
+        ],
+        takeaways: [
+          "Every call runs opener → discovery → value/bridge → close. Discovery is where the close happens.",
+          "Protect discovery time aggressively — if you haven't quantified the problem by minute 20, you're behind.",
+          "The agenda sets expectations, earns the next thirty seconds, and surfaces the first diagnostic.",
+          "Open with specific relevance, not features or stats — it proves preparation and buys credibility."
+        ],
+        top: [
+          "Opened with a clear time-boxed agenda and used the redirect as the first diagnostic.",
+          "Protected discovery time and cut the value section short when the problem wasn't yet quantified.",
+          "Opened with a specific relevance hook that proved preparation and earned listening credibility."
+        ],
+        rookie: [
+          "Pitched features in the opener, triggering the auditor's guard before any diagnosis.",
+          "Starved discovery to sell the value, leaving the problem unquantified at the close.",
+          "Let the prospect steer the call into an improvised pitch with no agenda to protect the structure."
+        ]
+      },
+      {
+        id: "m11l2",
+        title: "Cold Call, Discovery, Demo, Follow-Up, Close",
+        minutes: 10,
+        intro: "Each call type has its own structure and its own failure mode. Here's the arc for the five calls a remote closer runs every day.",
+        sections: [
+          { h: "Cold / first-touch call", p: [
+            "<strong>Arc:</strong> relevance opener → permission-seeking agenda → one diagnostic question → reason for the next step.",
+            "The cold call's job is not to close — it's to earn a booked discovery call. Open with relevance (why <strong>they</strong>, not why everyone), state the agenda in 30 seconds, ask one sharp diagnostic question, and convert to a scheduled next step. 'If that's worth a real conversation, can I get 15 minutes Thursday?'",
+            "Failure mode: pitching the product in a cold call. You haven't diagnosed yet — you're selling to a problem you haven't sized."
+          ]},
+          { h: "Discovery call (the workhorse)", p: [
+            "<strong>Arc:</strong> recap → diagnose the problem → quantify the cost → map the decision → bridge to the offer.",
+            "Open by recapping what you already know (proves listening). Diagnose the current situation and the desired future. Quantify the cost of the gap in their numbers. Map who decides and what they'll need. Bridge to a tailored offer.",
+            "Failure mode: asking questions without ever quantifying. Discovery without a number is research, not a sale."
+          ]},
+          { h: "Demo / second call", p: [
+            "<strong>Arc:</strong> recap the agreed problem → connect the demo to that problem → let them drive → bridge to the commitment.",
+            "A demo is not a feature tour — it's proof against the problem you diagnosed. Recap what they told you, then show only what answers that problem. Let the prospect drive (click, ask, react) so they own the experience. End by bridging the proof to the commitment.",
+            "Failure mode: a feature tour that answers questions they don't have. A demo without a recap of the diagnosis is a pitch."
+          ]},
+          { h: "Follow-up / third call", p: [
+            "<strong>Arc:</strong> recap what was agreed → address the open question → re-ask the close → book the next step.",
+            "Open with the recap of the last conversation (proves listening, re-earns the next thirty seconds). Address the one open question that was holding the deal. Re-ask the close with the date. If the deal has stalled, re-engage with a value-add, not a resend.",
+            "Failure mode: starting a follow-up with 'just following up' — that's pressure with no value and it accelerates the no."
+          ]},
+          { h: "Close call", p: [
+            "<strong>Arc:</strong> confirm all objections resolved → summarize the agreement → ask for the commitment with a date → handle the final objection → book.",
+            "The close call is the conclusion of the arc, not a new pitch. Confirm the sequence of resolved objections, summarize what's agreed, ask for the commitment with a specific date, and handle whatever final objection surfaces. Close with the next step booked on the calendar before you hang up.",
+            "Failure mode: re-pitching in the close call. The close is a confirmation and commitment, not another value argument."
+          ]}
+        ],
+        takeaways: [
+          "Cold call earns a booked discovery; it does not close.",
+          "Discovery quantifies the gap in their numbers — research without a number doesn't close.",
+          "Demo is proof against the diagnosed problem, not a feature tour.",
+          "Follow-up opens with a recap, never 'just following up.'",
+          "Close call confirms resolutions and books the commitment — it doesn't re-pitch."
+        ],
+        top: [
+          "Converted the cold call to a booked discovery with a sharp diagnostic question.",
+          "Recapped the diagnosis at the demo start so the proof answered the real problem.",
+          "Opened the follow-up with a recap and a value-add, not a resend."
+        ],
+        rookie: [
+          "Pitched the product in a cold call before any diagnosis.",
+          "Ran a feature-tour demo that didn't answer the diagnosed problem.",
+          "Opened a follow-up with 'just following up' and accelerated the no."
+        ]
+      },
+      {
+        id: "m11l3",
+        title: "Call Mechanics: Scripts, Pacing, and the Second Meeting",
+        minutes: 8,
+        intro: "Structure is the skeleton; mechanics are the muscle. The way you deliver a script, control pacing, and run a second meeting separates a structured closer from a disorganized one.",
+        sections: [
+          { h: "Scripts are scaffolds, not scripts", p: [
+            "A script gives you the structure and the key phrases — it should never be recited word-for-word. The prospect can hear a recital, and it reads as inauthentic. Use the script for the arc and the pivot phrases, then improvise the connective tissue in your own voice.",
+            "The goal: the structure is automatic, so your attention is free to listen and respond. A rehearsed structure lets you improvise well."
+          ]},
+          { h: "Pacing and the three-beat rhythm", p: [
+            "Good delivery has a rhythm: state, pause, respond. State your point or question clearly, pause (the silence that lets it land), then respond to what the prospect says. The pause between state and response is where the prospect's real reaction lives — and where most closers rush past.",
+            "Slow down on the close questions and the price. Speed reads as nervousness or evasion on the critical moments; a deliberate pace on the close signals confidence and gives the prospect room to decide."
+          ]},
+          { h: "The second meeting structure", p: [
+            "The second meeting is where most deals actually close — and where most closers lose them by starting fresh instead of building on the first. Open with a recap: 'Last time we talked, you said X, Y, and Z — is that still accurate?' The recap proves you listened, re-earns the next thirty seconds, and re-anchors the conversation to what was agreed.",
+            "Then move to the open question that's holding the deal, bridge to the commitment, and close. The second meeting is not a restart; it's the continuation of the first, with the agreements as the foundation."
+          ]},
+          { h: "Ending every call with the next step", p: [
+            "No call ends open-ended. Every call ends with a recap of what was agreed and a scheduled next step — a booked call, a sent one-pager with a review date, a trial start. 'I'll send the recap today; can we put 15 minutes Thursday to walk through it?'",
+            "Calendars close; inboxes don't. A booked next step is the close of the current call and the opener of the next one — the engine of momentum."
+          ]}
+        ],
+        takeaways: [
+          "Scripts are scaffolds — use the structure and pivot phrases, improvise the connective tissue.",
+          "Three-beat rhythm: state, pause, respond. Slow down on close questions and price.",
+          "The second meeting opens with a recap — it's a continuation, not a restart.",
+          "Every call ends with a recap and a booked next step — never open-ended."
+        ],
+        top: [
+          "Used the script as a scaffold and improvised naturally in their own voice.",
+          "Slowed the pace on the close questions and held the silence for the prospect to decide.",
+          "Opened the second meeting with a recap that re-anchored the conversation to the agreements."
+        ],
+        rookie: [
+          "Recited the script word-for-word, reading as inauthentic to the prospect.",
+          "Rushed the close questions, giving the prospect no room to decide.",
+          "Started the second meeting fresh, losing the agreements that should have been the foundation."
+        ]
+      }
+    ]
+  },
+
+  /* ---------------- M12: Mindset ---------------- */
+  {
+    id: "m12", n: 12,
+    title: "Mindset: The Closer's Inner Game",
+    desc: "The resilience, confidence, and discipline that make every technique work. Techniques without mindset collapse under rejection; mindset without technique is just confidence with no leverage.",
+    lessons: [
+      {
+        id: "m12l1",
+        title: "Resilience and the Rejection Engine",
+        minutes: 9,
+        intro: "Rejection is the raw material of the job. Building a relationship with it — not enduring it — is what separates closers who sustain from those who burn out.",
+        sections: [
+          { h: "Rejection is data, not verdicts", p: [
+            "A 'no' is rarely a verdict on you — it's information about the deal, the timing, or the fit. Reframe each rejection as a diagnostic: was it price, risk, timing, authority, or fit? Naming the cause turns a painful no into actionable data.",
+            "The closers who sustain treat rejection like feedback, not failure. They don't avoid it (you can't), and they don't absorb it as identity (it isn't). They extract the signal and move to the next rep."
+          ]},
+          { h: "The volume game and emotional detachment", p: [
+            "High-ticket closing is a volume game with a low conversion rate. Most calls end in a no — that's the math, not a reflection of your ability. Detachment is the skill: feel the call fully while you're on it, then let it go fully when it's over.",
+            "The discipline is a clean reset between calls. A held grudge, a carried worry, or a ruminating replay bleeds into the next call and degrades your presence. Close the call, close the emotional file, open the next one fresh."
+          ]},
+          { h: "Confidence is earned, not assumed", p: [
+            "Confidence that isn't earned is bravado — and buyers can smell it. Confidence earned through preparation, reps, and honest self-review is the kind that holds under pressure. Before every call, know your material, your prospect's situation, and your own capability — the confidence follows.",
+            "The shortcut is reps: every rep builds the evidence that you can handle what's coming, and that evidence is what confidence is made of. Reps before confidence, confidence before closes."
+          ]},
+          { h: "The pre-call ritual", p: [
+            "A consistent pre-call ritual centers you before you dial: review the prospect's situation, state your objective for the call, run a quick mental rehearsal of the arc, and arrive calm and present. The ritual isn't superstition — it's how you switch from the noise of the day into the focused state a call requires.",
+            "The ritual works because it's repeatable. Same steps, same state, every call — the structure of the ritual produces the structure of the performance."
+          ]},
+          { h: "Growth mindset vs. outcome mindset", p: [
+            "Outcome-minded closers judge every call by whether it closed — and spiral after the no. Growth-minded closers judge by what they learned and whether their technique improved. The growth frame keeps you in the rep even when the outcome is negative, because the rep is the only thing you control.",
+            "You control the prep, the ask, the technique, and the next step. You don't control the prospect's decision. Focus on the controllable, and the outcomes follow — or they don't, and you still improve."
+          ]}
+        ],
+        takeaways: [
+          "Rejection is data, not a verdict — name the cause and extract the signal.",
+          "Detach between calls: feel the call fully, let it go fully, reset fresh for the next.",
+          "Confidence is earned through preparation and reps, never assumed.",
+          "A repeatable pre-call ritual produces a repeatable performance state.",
+          "Focus on the controllable (prep, ask, technique, next step), not the outcome you can't control."
+        ],
+        top: [
+          "Reframed a no as a named cause (price/timing/etc.) and moved to the next rep.",
+          "Cleanly reset between calls, bringing full presence to the next one.",
+          "Judged calls by what they learned, not just whether they closed."
+        ],
+        rookie: [
+          "Treated a no as a personal verdict and carried it into the next call.",
+          "Ruminated on a lost deal instead of extracting the signal and resetting.",
+          "Judged every call by the outcome and spiraled after the no."
+        ]
+      },
+      {
+        id: "m12l2",
+        title: "Preparation, Discipline, and the Daily System",
+        minutes: 8,
+        intro: "Mindset is not just mental — it's the discipline of a daily system. The closers who sustain are the ones who treat the craft as a practice, not a performance.",
+        sections: [
+          { h: "The daily system", p: [
+            "A working day for a remote closer runs on a repeatable system: <strong>morning prep</strong> (review the day's calls, set objectives, run the pre-call ritual), <strong>call blocks</strong> (focused blocks of calls with a clear objective each), <strong>recap and reset</strong> (after each call, log the outcome and reset), and <strong>end-of-day review</strong> (review the day's data, prep tomorrow, log the rep).",
+            "The system's power is that it removes the decision of 'what do I do now.' The structure carries you through the day, so your energy goes into the calls, not into figuring out what to do next."
+          ]},
+          { h: "Preparation is the difference maker", p: [
+            "Preparation is the highest-leverage activity in the day. Ten minutes of prep per call — reviewing the prospect's situation, stating the objective, rehearsing the arc — multiplies the effectiveness of the call itself. A prepared closer asks sharper questions, handles objections faster, and closes more.",
+            "The shortcut of skipping prep is the most expensive one in the job. It saves ten minutes and costs the call."
+          ]},
+          { h: "Self-review and the honest scorecard", p: [
+            "After every call, run an honest self-review: what worked, what didn't, what to change. Rate yourself against a rubric (did I validate before answering? did I quantify the problem? did I book the next step?). Honest self-scoring is the skill — grade like a coach, not a fan.",
+            "The review is where technique becomes muscle. A rep without review is a rep that only builds habits — good or bad. A rep with review builds the right habits deliberately."
+          ]},
+          { h: "The discipline of consistency", p: [
+            "The craft is built on consistency, not intensity. The closers who sustain are the ones who do the daily system every day — the reps, the prep, the review — even when the day is hard. Intensity burns out; consistency compounds.",
+            "The compounding works in both directions: every rep builds technique, every review sharpens judgment, every prepared call builds confidence. The daily system is how the compound interest of the craft is earned."
+          ]}
+        ],
+        takeaways: [
+          "A daily system: morning prep, call blocks, recap/reset, end-of-day review.",
+          "Ten minutes of prep per call is the highest-leverage activity — never skip it.",
+          "Self-review after every call, graded honestly against a rubric, builds technique into muscle.",
+          "Consistency compounds; intensity burns out. Do the system every day."
+        ],
+        top: [
+          "Ran a repeatable daily system with no gaps, even on hard days.",
+          "Prepped every call and never skipped it to save time.",
+          "Self-reviewed every call honestly, grading like a coach."
+        ],
+        rookie: [
+          "Improvised the day's plan and wasted energy on 'what do I do now.'",
+          "Skipped prep to save time and lost the effectiveness of the call.",
+          "Skipped self-review, so reps built habits without sharpening them."
+        ]
+      }
+    ]
+  },
+
+  /* ---------------- M13: CRM Literacy ---------------- */
+  {
+    id: "m13", n: 13,
+    title: "CRM Literacy",
+    desc: "The CRM is the closer's operating system — pipeline, notes, handoffs, and data hygiene. CRM competence is the difference between a deal that moves and one that vanishes into a forgotten inbox.",
+    lessons: [
+      {
+        id: "m13l1",
+        title: "The CRM as the Closer's Operating System",
+        minutes: 9,
+        intro: "A CRM is not a digital filing cabinet — it's the system that holds your pipeline, your relationships, and your next actions. Treating it with discipline is non-negotiable for a remote closer.",
+        sections: [
+          { h: "What the CRM actually holds", p: [
+            "A working CRM holds four things, always current: <strong>the pipeline</strong> (every deal, its stage, and its value), <strong>the next action</strong> (what happens next, with a date), <strong>the relationship</strong> (who's involved, their roles, the history), and <strong>the notes</strong> (what was said, agreed, and owed).",
+            "If any of these is stale, the deal is at risk. A deal with no next action dies in the CRM. A relationship with no role notes can't be navigated. Notes with no agreements can't be recalled."
+          ]},
+          { h: "The pipeline stages and their meaning", p: [
+            "A clear pipeline has defined stages with defined exit criteria: <strong>Qualified</strong> (problem, budget, authority, timeline confirmed) → <strong>Discovery booked</strong> → <strong>Discovery done</strong> → <strong>Proposal/demo</strong> → <strong>Close in progress</strong> → <strong>Won/Lost</strong>.",
+            "Each stage has an exit rule: you don't move to 'Discovery done' until you've quantified the problem. You don't move to 'Close in progress' until the objections are handled. The stages aren't labels — they're gates that prevent premature optimism and hidden stalls."
+          ]},
+          { h: "Next actions: the deal's lifeblood", p: [
+            "Every deal in the CRM has exactly one clear next action with a date. 'Follow up' is not a next action — 'Call Rachel Thursday re: the one-pager' is. The next action is what keeps the deal moving and what makes the follow-up possible without sifting through history.",
+            "The rule: a deal with no dated next action is a deal that will stall. The next action is the engine of momentum in the CRM."
+          ]},
+          { h: "Data hygiene: the discipline that compounds", p: [
+            "CRM value depends entirely on data quality. Log every call's outcome and agreed next step <strong>immediately after</strong> the call, while it's fresh. Don't batch it for 'later' — later is when details vanish and the deal stalls.",
+            "Consistent hygiene compounds: clean data gives you accurate pipeline visibility, reliable forecasts, and the ability to spot a stalled deal before it's too late. Dirty data gives you a confident-looking pipeline that's actually full of ghosts."
+          ]},
+          { h: "The CRM in the daily system", p: [
+            "The CRM is part of the daily system: morning review of the pipeline and today's next actions, call execution, immediate post-call logging, and end-of-day pipeline review. The CRM isn't a separate chore — it's the record of the system itself.",
+            "A closer who logs religiously can pick up any deal after a break and know exactly where it stands. A closer who doesn't can never fully trust their pipeline — and never fully trust their next move."
+          ]}
+        ],
+        takeaways: [
+          "The CRM holds pipeline, next action, relationship, and notes — all must stay current.",
+          "Pipeline stages are gates with exit criteria, not just labels — they prevent premature optimism.",
+          "Every deal has one dated next action — 'follow up' is not a next action.",
+          "Log immediately after every call; batched logging loses the details and stalls the deal.",
+          "Clean CRM data compounds into accurate pipeline, forecasts, and stall detection."
+        ],
+        top: [
+          "Logged every call immediately, with the agreed next action and date.",
+          "Used pipeline stages as gates with exit criteria, not just labels.",
+          "Every deal had one clear, dated next action — never a vague 'follow up.'"
+        ],
+        rookie: [
+          "Batched logging for 'later' and lost the details that mattered.",
+          "Used pipeline stages as labels without exit criteria, creating false optimism.",
+          "Left deals with no dated next action, letting them stall silently."
+        ]
+      },
+      {
+        id: "m13l2",
+        title: "Handoffs, Notes, and CRM Simulation",
+        minutes: 9,
+        intro: "For setters and closers working as a team, the CRM is the handoff system. And for solo closers, the discipline of simulating the handoff — even to yourself — sharpens every note you write.",
+        sections: [
+          { h: "The setter-to-closer handoff", p: [
+            "A setter's handoff is the closer's starting point. A good handoff carries the three facts that matter: <strong>the problem</strong> (what they're solving), <strong>the context</strong> (budget, timeline, decision structure), and <strong>the next action</strong> (what's booked, what's expected).",
+            "The handoff note should let the closer open the call referencing what the setter learned — 'I understand you're looking at Q3 timing and your team's reporting is the main gap' — so the closer sounds prepared from sentence one, not like they're starting cold.",
+            "A weak handoff ('hot lead, call them') forces the closer to re-discover everything the setter already learned. A strong handoff multiplies the setter's work and makes the closer's call twice as effective."
+          ]},
+          { h: "Notes that carry the deal forward", p: [
+            "A good CRM note is a recap of what was said, agreed, and owed — written so a future reader (you, next week, or a teammate) can pick up exactly where the call left off. Include: the agreed outcome, the open question, the next action with a date, and any commitments made.",
+            "The test for a note: read it a week later and know exactly what happens next and when. If you can't, the note wasn't written for the future — it was written for the moment, which is the wrong audience."
+          ]},
+          { h: "CRM simulation: practice the discipline", p: [
+            "CRM discipline is a skill, and like any skill it's built with reps. Simulate the CRM workflow: after a mock call, write the note as you would in the real CRM — recap, open question, next action with a date. Then, in a second pass, read your own note a week 'later' and see if it tells you what to do next.",
+            "The simulation builds the habit of writing for the future reader, not the present moment. It also surfaces the gap between what you remember and what you actually logged — the gap that stalls real deals."
+          ]},
+          { h: "Pipeline hygiene simulation", p: [
+            "Simulate a pipeline review: take a set of mock deals at various stages, and for each, identify the next action, check the exit criteria for the current stage, and decide whether to advance, hold, or regression the deal. This builds the judgment of pipeline management — the skill that turns a list of contacts into a predictable, manageable flow.",
+            "The discipline of the simulation is the discipline of the real pipeline: every deal has a stage, a next action, and a clear path forward — or it doesn't belong in the pipeline."
+          ]}
+        ],
+        takeaways: [
+          "A setter's handoff carries problem, context, and next action — so the closer opens prepared.",
+          "Notes are written for the future reader: recap, open question, next action with a date.",
+          "Simulate the CRM workflow after mock calls to build the note-writing habit.",
+          "Simulate pipeline reviews to build the judgment of stage gates and next actions."
+        ],
+        top: [
+          "Wrote handoffs and notes that let anyone pick up the deal exactly where it left off.",
+          "Simulated the CRM workflow after mock calls, building the logging habit.",
+          "Reviewed a mock pipeline with stage gates and clear next actions for every deal."
+        ],
+        rookie: [
+          "Wrote vague handoffs that forced the closer to re-discover what the setter learned.",
+          "Wrote notes for the present moment, not the future reader.",
+          "Let mock deals sit with no next action, building the habit of stalling real ones."
+        ]
+      }
+    ]
+  },
+
   ];
 
   /* ---------------- Simulator scenarios ---------------- */
@@ -3158,8 +3780,735 @@ window.CC = (function () {
         { w: "p", t: "Then let's use it. One month, one metric, clean exit — you get the result or you walk with nothing owed. The timing question becomes a one-month decision instead of a long-term one, and the regret risk is gone by design. If after the month the numbers are there, the full commitment is an easy yes; if they're not, you've protected yourself exactly as you intended. Shall I set up the one-month trial?" },
         { w: "c", t: "Yes. The bounded trial is the right way in." }
       ]
+    },
+
+    /* -- c57: Setter cold outbound, permission -- */
+    {
+      id: "cv57",
+      title: "Setter — Cold Outbound Permission",
+      category: "Setter",
+      role: "setter",
+      tone: "Founder / Marketing Director",
+      difficulty: 2,
+      transcript: [
+        { speaker: "rep", text: "Hi Mara, this is Devon with Brightline — I saw your team just launched a new product line. I know that's usually when reporting gets messy. Worth fifteen minutes to look at whether your current stack is holding the line?" },
+        { speaker: "buyer", text: "Fifteen minutes is fine, but I'm skeptical a tool solves this." },
+        { speaker: "rep", text: "Totally fair — and I'm not here to sell you a tool. The fifteen minutes is: I'll ask you three questions about how reporting is handled today, and you'll tell me if it's worth continuing. If not, we're done." }
+      ],
+      analysis: "The setter earns the call through a <strong>relevance opener + reason + permission</strong> arc. They don't pitch — they offer a defined, low-commitment exchange, which reduces the skeptic's friction. The 'you tell me if it's worth continuing' transfers control to the buyer.",
+      do: [
+        "Open with a specific, visible reason (the new product line) that proves research.",
+        "Offer a bounded, defined exchange instead of an open-ended pitch.",
+        "Give the buyer control over whether to continue — it lowers the defensive wall."
+      ],
+      dont: [
+        "Pitching the product in the first breath before earning attention.",
+        "Opening with a generic 'I wanted to see if you'd be open to a call' that proves no research."
+      ],
+      drill: [
+        "What one specific, visible fact about this prospect would you cite in the opener?",
+        "In one sentence, what is the reason for the call — and how do you make it bounded?",
+        "How do you give the buyer control over whether to continue?"
+      ]
+    },
+
+    /* -- c58: Setter gatekeeper -- */
+    {
+      id: "cv58",
+      title: "Setter — Reaching the Decision-Maker",
+      category: "Setter",
+      role: "setter",
+      tone: "Gatekeeper / Office Manager",
+      difficulty: 2,
+      transcript: [
+        { speaker: "buyer", text: "Sam's not available — she's in back-to-back meetings all day. You can leave something and I'll pass it on." },
+        { speaker: "rep", text: "I appreciate that. Would it help if I made it worth her time — I'll send one specific question for her to answer in her own time, and if it's not relevant she can ignore it. Do you know if she's the one handling the reporting side, or is that someone else?" },
+        { speaker: "buyer", text: "She's the one on the reporting. I'll tell her you'll send one question." },
+        { speaker: "rep", text: "Perfect — and if she's open to it, I can hold ten minutes on her calendar whenever works. I'll send the one question now so it's in her inbox." }
+      ],
+      analysis: "The setter doesn't fight the gatekeeper or try to bypass them — they <strong>cooperate and add value through the gatekeeper</strong>. The one-question approach gives the decision-maker a low-friction entry, and the setter asks a qualifying question (who owns reporting) while cooperating.",
+      do: [
+        "Cooperate with the gatekeeper instead of trying to bypass them.",
+        "Offer a low-friction entry (one question) that respects the decision-maker's time.",
+        "Use the exchange to qualify who owns the decision."
+      ],
+      dont: [
+        "Arguing with the gatekeeper or insisting on being transferred.",
+        "Leaving a generic 'please pass this along' with no reason for the decision-maker to engage."
+      ],
+      drill: [
+        "How do you cooperate with a gatekeeper while still reaching the decision-maker?",
+        "What's a low-friction entry you'd offer that gives the decision-maker a reason to respond?",
+        "What one qualification question can you ask the gatekeeper while cooperating?"
+      ]
+    },
+
+    /* -- c59: Setter disqualification -- */
+    {
+      id: "cv59",
+      title: "Setter — Clean Disqualification",
+      category: "Setter",
+      role: "setter",
+      tone: "Existing satisfied user",
+      difficulty: 1,
+      transcript: [
+        { speaker: "rep", text: "Thanks for taking the call, Reid. Before we dig in — are you currently handling reporting with a tool you're happy with, or is there a gap you're trying to solve?" },
+        { speaker: "buyer", text: "We just implemented a system last quarter and the team's fully trained on it. We're actually in good shape." },
+        { speaker: "rep", text: "That's exactly what I needed to hear — honestly, if you're in good shape, you don't need us, and I'd rather not waste your time. If that ever changes or the system starts to strain, I'll send a one-line note you can reply to. Fair enough?" },
+        { speaker: "buyer", text: "Fair enough — and I appreciate the honesty." }
+      ],
+      analysis: "The setter qualifies honestly and <strong>disqualifies cleanly</strong> instead of forcing a meeting that won't convert. Disqualifying saves the closer's time and builds the kind of trust that can pay off if the situation changes — a forced meeting with a happy buyer is a lost deal and a damaged reputation.",
+      do: [
+        "Ask the qualification question early to check for an existing solution.",
+        "Disqualify honestly and leave the door open with a low-pressure future touch.",
+        "Value the buyer's time over the meeting — it builds trust that compounds."
+      ],
+      dont: [
+        "Forcing a meeting with a buyer who's already happy with a solution.",
+        "Disqualifying abruptly and leaving no door for when the situation changes."
+      ],
+      drill: [
+        "What qualification question reveals early whether a buyer has an existing solution?",
+        "How do you disqualify while still leaving a door open for the future?",
+        "Why is clean disqualification better for the team than a forced meeting?"
+      ]
+    },
+
+    /* -- c60: Setter confirming a call, show rate -- */
+    {
+      id: "cv60",
+      title: "Setter — Confirming a Booked Call",
+      category: "Setter",
+      role: "setter",
+      tone: "Warm prospect",
+      difficulty: 1,
+      transcript: [
+        { speaker: "rep", text: "Hi Nadia, this is Devon from Brightline — I'm calling to confirm our call Thursday at 10. Just wanted to make sure that time still works for you?" },
+        { speaker: "buyer", text: "Oh — I think I have a conflict that morning, actually." },
+        { speaker: "rep", text: "No problem at all. Two things I wanted to cover: how reporting is handled today, and where you'd want it to be. If Thursday morning's tough, I can hold 2 on Thursday afternoon or move to Friday morning — which is easier?" },
+        { speaker: "buyer", text: "Friday morning works." },
+        { speaker: "rep", text: "Done — I'll send a fresh invite for Friday at 9 and the agenda so you know exactly what we'll cover. I'll confirm again Thursday evening." }
+      ],
+      analysis: "The setter's confirmation call is a <strong>show-rate lever</strong>: confirming the time, surfacing conflicts early, offering easy alternatives, and re-confirming the day before. Every touch reduces the chance of a no-show. The agenda-setting ensures the buyer knows what they're showing up for.",
+      do: [
+        "Confirm the booking and surface conflicts before they become no-shows.",
+        "Offer two easy alternatives — it makes rebooking frictionless.",
+        "Send the agenda and re-confirm the day before to lock in show rate."
+      ],
+      dont: [
+        "Assuming the booked call will show up without a confirmation.",
+        "Rescheduling without an agenda, leaving the buyer unsure what they're attending."
+      ],
+      drill: [
+        "What does a confirmation touch accomplish beyond 'are we still on?'",
+        "How do you offer alternatives that make rebooking frictionless?",
+        "What two elements lock in show rate for a booked call?"
+      ]
+    },
+
+    /* -- c61: Setter re-engaging a no-show -- */
+    {
+      id: "cv61",
+      title: "Setter — Re-engaging a No-Show",
+      category: "Setter",
+      role: "setter",
+      tone: "No-show prospect",
+      difficulty: 2,
+      transcript: [
+        { speaker: "rep", text: "Hi Marcus, Devon from Brightline — I was on the line at 10 and didn't catch you. No worries, I know days get away from all of us." },
+        { speaker: "buyer", text: "Yeah, sorry — the morning just exploded on me." },
+        { speaker: "rep", text: "Totally understandable. The two things I wanted to cover were how your reporting is handled today and where you'd want it to be. I can hold the same time tomorrow, or if afternoons are better, I have 3 — which works?" }
+      ],
+      analysis: "A no-show isn't a lost deal — it's a misaligned appointment. The setter re-engages with <strong>zero pressure and a reason to rebook</strong>, naming what the call was about so the buyer can rebook easily. The re-engagement protects the deal and the closer's time.",
+      do: [
+        "Open with zero pressure — acknowledge the no-show without blame.",
+        "Name the two things the call covers, giving the buyer a reason to rebook.",
+        "Offer the same slot and an alternative to make rebooking easy."
+      ],
+      dont: [
+        "Sending a resend with no context, which reads as pressure or guilt.",
+        "Dropping the deal after a no-show instead of re-engaging with a reason."
+      ],
+      drill: [
+        "How do you open a re-engagement without making the buyer feel blamed?",
+        "What's a reason to rebook that you'd name in the message?",
+        "Why is re-engaging a no-show better than dropping the deal?"
+      ]
+    },
+
+    /* -- c62: Setter qualification, authority -- */
+    {
+      id: "cv62",
+      title: "Setter — Qualifying Authority",
+      category: "Setter",
+      role: "setter",
+      tone: "Champion / Team Lead",
+      difficulty: 2,
+      transcript: [
+        { speaker: "buyer", text: "This is interesting — reporting has been a sore point for us. But I'd have to run it by my boss before anything moves." },
+        { speaker: "rep", text: "That's smart, and I'd want to get your boss's perspective too. Two quick questions so the call with them is useful: is your boss the one who owns the reporting budget, and is there a timeline you're working against?" },
+        { speaker: "buyer", text: "She owns the budget, and we're trying to have it sorted before the quarter closes." },
+        { speaker: "rep", text: "Got it — so the budget owner is your boss and there's a quarter-close timeline. Would it make sense to hold a call with her included, so you're not relaying everything back and forth?" }
+      ],
+      analysis: "The setter qualifies the two things that matter — <strong>who owns the budget (authority) and the timeline</strong> — and then offers to include the decision-maker directly. Including the boss removes the relay friction and sets up a call where the decision-maker is present.",
+      do: [
+        "Qualify the budget owner and the timeline directly.",
+        "Offer to include the decision-maker on the call to remove relay friction.",
+        "Use the champion's admission as a signal to involve the boss, not a stall."
+      ],
+      dont: [
+        "Treating 'I'd have to run it by my boss' as a hard wall and dropping the deal.",
+        "Booking a call with only the champion and later discovering the boss never hears the pitch."
+      ],
+      drill: [
+        "What two things should a setter qualify when the buyer isn't the budget owner?",
+        "How do you offer to include the decision-maker without pressuring the champion?",
+        "Why is including the boss on the call better than relaying through the champion?"
+      ]
+    },
+
+    /* -- c63: Setter handoff to closer -- */
+    {
+      id: "cv63",
+      title: "Setter — The Three-Fact Handoff",
+      category: "Setter",
+      role: "setter",
+      tone: "Internal, to closer",
+      difficulty: 2,
+      transcript: [
+        { speaker: "rep", text: "Hey Rita — quick handoff on the 3 o'clock with Elena. The problem: her team's monthly reporting takes nine days because the data's split across three tools and nobody owns consolidation." },
+        { speaker: "buyer", text: "And the two other facts?" },
+        { speaker: "rep", text: "Context: she owns the budget herself, and she's trying to get this fixed before the board review in three weeks. Next action: call is at 3, she's expecting you, and she's open to a solution if it cuts the nine days down." }
+      ],
+      analysis: "The handoff carries exactly the <strong>three facts that matter</strong>: the problem (quantified), the context (budget owner, timeline), and the next action (what's booked, what's expected). It lets the closer open the call sounding prepared from sentence one — no re-discovery.",
+      do: [
+        "Carry the three facts: quantified problem, context, and next action.",
+        "Include the budget owner and timeline in the context so the closer can frame the call.",
+        "Keep the handoff tight enough that the closer can absorb it in seconds."
+      ],
+      dont: [
+        "Handing off with vague labels like 'hot lead, call her' — the closer re-discovers everything.",
+        "Omitting the timeline, which is often the thing that makes the close urgent."
+      ],
+      drill: [
+        "What three facts should every setter handoff carry?",
+        "Why does the context (budget owner, timeline) matter to the closer?",
+        "What's the cost of a vague handoff to the closer and the deal?"
+      ]
+    },
+
+    /* -- c64: Closer discovery, quantify -- */
+    {
+      id: "cv64",
+      title: "Closer — Quantifying the Problem",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "rep", text: "Thanks for the time, Priya. The setter mentioned reporting is a sore point. Can I ask — when you say it's a sore point, what's the actual cost you're feeling? Is it hours, or something else?" },
+        { speaker: "buyer", text: "It's mostly hours — my team spends a full week each month just consolidating the numbers." },
+        { speaker: "rep", text: "A full week a month. So roughly fifty hours of team time each month just on consolidation — is that time you'd rather spend on the actual work, or on the strategy?" }
+      ],
+      analysis: "The closer quantifies the problem — <strong>turns 'sore point' into a measurable cost</strong> (a week, fifty hours a month). Quantifying the pain makes it real and makes the solution's value calculable. The final question ties the cost to what the buyer would rather be doing.",
+      do: [
+        "Ask what the problem actually costs — hours, money, or headcount.",
+        "Convert vague pain into a specific, measurable figure.",
+        "Tie the quantified cost to what the buyer would rather do with that time."
+      ],
+      dont: [
+        "Accepting a vague 'it's a sore point' without quantifying it.",
+        "Leaving the pain abstract, which makes the solution's value hard to justify."
+      ],
+      drill: [
+        "What questions turn a vague problem into a quantified cost?",
+        "Why does quantifying the pain make the close easier?",
+        "How do you tie the quantified cost to what the buyer values?"
+      ]
+    },
+
+    /* -- c65: Closer bridge, tailored -- */
+    {
+      id: "cv65",
+      title: "Closer — Tailored Bridge to the Offer",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "rep", text: "So the real cost is fifty hours a month of consolidation that your team would rather spend on analysis. Here's what that means for the solution: if we can get that consolidation down from nine days to a day and a half, that's roughly forty hours back into your team's week — does that match what you'd want the fix to do?" },
+        { speaker: "buyer", text: "That's exactly the outcome we're looking for." }
+      ],
+      analysis: "The closer <strong>bridges from the quantified pain to the solution's value in the buyer's own terms</strong> — not a generic feature pitch, but a specific outcome (forty hours back). The bridge makes the offer feel like it was built for this buyer, which is what makes the close natural.",
+      do: [
+        "Bridge from the quantified pain to a specific outcome, not a generic feature.",
+        "State the outcome in the buyer's own terms (hours back, time saved).",
+        "Confirm the outcome matches what the buyer wants before moving to the close."
+      ],
+      dont: [
+        "Pitching features generically without connecting them to this buyer's quantified pain.",
+        "Assuming the outcome the buyer wants instead of confirming it."
+      ],
+      drill: [
+        "How do you bridge a quantified pain to a specific solution outcome?",
+        "What's the difference between a tailored bridge and a generic feature pitch?",
+        "Why confirm the outcome before moving to the close?"
+      ]
+    },
+
+    /* -- c66: Closer objection, 'we tried before' -- */
+    {
+      id: "cv66",
+      title: "Closer — 'We Tried Something Like This'",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "buyer", text: "We tried a reporting tool two years ago and it was a disaster. The team hated it and we abandoned it." },
+        { speaker: "rep", text: "That's a fair concern, and I'd want to understand it rather than talk past it. What specifically made it a disaster — was it the setup, the interface, or the team not adopting it?" },
+        { speaker: "buyer", text: "Honestly, the setup took forever and nobody wanted to learn a new tool." },
+        { speaker: "rep", text: "So the failure was setup time and adoption — not that the concept was wrong. That's exactly what we've changed: setup in days, and we handle the adoption piece with your team. Would it be fair to see the difference on a short demo?" }
+      ],
+      analysis: "The closer doesn't dismiss the past failure — they <strong>dissect it to find what actually failed</strong> (setup, adoption) and show how the current solution addresses that specific failure. Reframing 'the concept failed' to 'the execution failed' opens the door without minimizing the experience.",
+      do: [
+        "Ask what specifically made the previous attempt fail — don't talk past it.",
+        "Reframe the failure to its actual cause, not the concept.",
+        "Show how the current solution addresses that specific cause, then offer a low-commitment next step."
+      ],
+      dont: [
+        "Dismissing the past failure or claiming your solution is 'not like that.'",
+        "Assuming the failure reason instead of asking the buyer."
+      ],
+      drill: [
+        "How do you handle a 'we tried before' objection without dismissing it?",
+        "What reframe separates a failed execution from a failed concept?",
+        "What next step converts the reframe into momentum?"
+      ]
+    },
+
+    /* -- c67: Closer objection, budget/authority -- */
+    {
+      id: "cv67",
+      title: "Closer — 'I Need to Talk to My Partner'",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "buyer", text: "I like what you're saying, but I can't make this decision alone — my husband and I handle the budget together." },
+        { speaker: "rep", text: "That makes sense, and I'd want both of you comfortable with it. Can I ask — what's the one thing he'd want to know before saying yes? If we address that directly, he'll have what he needs." },
+        { speaker: "buyer", text: "He'd want to know it actually pays for itself, not just that it works." },
+        { speaker: "rep", text: "Perfect — then let's get the ROI number nailed down together. If the fifty hours a month translates to a clear dollar value, he'll have exactly what he needs. Would it help if I put that in writing so you can share it with him?" }
+      ],
+      analysis: "The closer doesn't push past the partner objection — they <strong>collaborate with the buyer to identify the partner's real concern</strong> and address it directly. The ROI framing gives the partner what they need, and putting it in writing removes the relay friction.",
+      do: [
+        "Ask what the partner would need to know before saying yes.",
+        "Address that specific concern with concrete evidence (the ROI number).",
+        "Put it in writing so the buyer can share it without relay loss."
+      ],
+      dont: [
+        "Pushing for a yes anyway, which leaves the partner as a hidden no.",
+        "Assuming the partner's concern instead of asking the buyer."
+      ],
+      drill: [
+        "How do you handle a 'I need to talk to someone else' objection collaboratively?",
+        "What's the partner's likely real concern, and how do you address it?",
+        "Why put the evidence in writing for the buyer to share?"
+      ]
+    },
+
+    /* -- c68: Closer objection, timing -- */
+    {
+      id: "cv68",
+      title: "Closer — 'Not the Right Time'",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "buyer", text: "This could be useful, but we're in the middle of a big project — now is just not a good time." },
+        { speaker: "rep", text: "I understand, and I don't want to push on bad timing. So I'm curious — when the current project wraps up, roughly when do you think you'd have room to look at this? Is it weeks, or is it a quarter?" },
+        { speaker: "buyer", text: "Probably after the quarter closes, so about six weeks." },
+        { speaker: "rep", text: "Got it. Rather than let this go cold, I'll send you a short note with the key points now so you have it, and I'll circle back right after the quarter closes. If the timing shifts, you can tell me to hold — fair?" }
+      ],
+      analysis: "The closer doesn't argue with bad timing — they <strong>get a specific future date and set a follow-up</strong>. A vague 'not now' becomes a six-week window, and a clear follow-up keeps the deal alive instead of letting it go cold.",
+      do: [
+        "Accept the timing without argument, then ask for a specific future window.",
+        "Convert 'not now' into a date or a timeframe.",
+        "Leave a clear value note and set a specific follow-up to keep the deal alive."
+      ],
+      dont: [
+        "Arguing that 'now is actually a good time' — which pressures and loses the deal.",
+        "Accepting 'not now' vaguely and letting the deal go cold with no follow-up."
+      ],
+      drill: [
+        "How do you convert a vague 'not now' into a specific window?",
+        "What do you leave behind so the deal doesn't go cold?",
+        "Why is a specific follow-up better than 'I'll reach out again'?"
+      ]
+    },
+
+    /* -- c69: Closer close, agenda summary -- */
+    {
+      id: "cv69",
+      title: "Closer — Close on a Second Meeting",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "rep", text: "Let me recap where we are, Priya. The problem is fifty hours a month lost to consolidation. The outcome you want is that time back in your team's week. The open question is how quickly we can get it running without disrupting your current project. Does that recap sound right?" },
+        { speaker: "buyer", text: "Yes, that's accurate." },
+        { speaker: "rep", text: "Good. The next step I'd suggest is a short technical session — we walk your team through a live setup on a sample, so you can see the timeline and the effort firsthand. I can hold Thursday at 2 or Friday at 10 — which gives your team more value?" }
+      ],
+      analysis: "The closer closes by <strong>recapping the discovery in the buyer's terms and booking the next step</strong>. The recap confirms mutual understanding, and the close is a specific, valuable next step (a technical session) with a clear choice of times — not an open-ended 'let me know.'",
+      do: [
+        "Recap the problem, outcome, and open question in the buyer's terms.",
+        "Confirm the recap before moving to the close.",
+        "Close with a specific, valuable next step and offer a clear choice of times."
+      ],
+      dont: [
+        "Moving to the close without confirming the recap — the buyer may not agree with your version.",
+        "Closing with 'let me know what you think,' which leaves the deal drifting."
+      ],
+      drill: [
+        "What three things should the recap before a close contain?",
+        "Why confirm the recap before booking the next step?",
+        "What makes a next step valuable rather than open-ended?"
+      ]
+    },
+
+    /* -- c70: Closer pressure, hold -- */
+    {
+      id: "cv70",
+      title: "Closer — Handling Pressure Without Conceding",
+      category: "Closer",
+      role: "closer",
+      tone: "Procurement / CFO",
+      difficulty: 3,
+      transcript: [
+        { speaker: "buyer", text: "My other vendor just dropped their price to match. Can you do the same, or I'll go with them?" },
+        { speaker: "rep", text: "I understand price matters, and I'm not going to pretend it doesn't. What I can tell you is why our number holds: we handle the setup and adoption, so you're not paying for a tool you have to implement yourself. If the total cost — implementation plus ongoing — is what matters, our number is competitive. What's the full picture you're comparing?" },
+        { speaker: "buyer", text: "I hadn't factored in the implementation time with the other vendor, actually." },
+        { speaker: "rep", text: "That's the difference. If we look at total cost rather than the sticker, the comparison changes. Want me to lay out both side by side so you can see it?" }
+      ],
+      analysis: "The closer doesn't fold under a price squeeze — they <strong>hold the value and reframe to total cost</strong>, then bring the buyer to see the comparison honestly. Conceding on price teaches the buyer to squeeze; holding on value with evidence keeps the deal honest.",
+      do: [
+        "Acknowledge price matters, then hold the value with a specific reason.",
+        "Reframe the comparison to total cost, not the sticker.",
+        "Bring the buyer to see the comparison side by side — evidence, not argument."
+      ],
+      dont: [
+        "Conceding price to hold the deal — it teaches the buyer to squeeze next time.",
+        "Arguing instead of showing the comparison with evidence."
+      ],
+      drill: [
+        "How do you hold value under a direct price squeeze?",
+        "What reframe changes a sticker comparison into a total-cost comparison?",
+        "Why is evidence better than argument in a price objection?"
+      ]
+    },
+
+    /* -- c71: Closer recap email -- */
+    {
+      id: "cv71",
+      title: "Closer — Post-Call Recap Email",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 2,
+      transcript: [
+        { speaker: "rep", text: "Priya, thanks for the time today. Quick recap so we're aligned: your team loses fifty hours a month to consolidation, the outcome you want is that time back, and the open question is setup timeline. The next step is the technical session — I'm holding Thursday at 2 and Friday at 10. Let me know which works and I'll send the invite." }
+      ],
+      analysis: "The post-call recap email <strong>locks in the discovery and the next step</strong> in writing. It prevents the deal from drifting between calls and gives the buyer a clear record of what was agreed — the written recap is what turns a conversation into commitment.",
+      do: [
+        "Recap the problem, outcome, and next step in writing immediately after the call.",
+        "Confirm the specific next step and the time options, not an open-ended follow-up.",
+        "Keep the recap short and aligned with what was actually said."
+      ],
+      dont: [
+        "Sending no recap, letting the deal drift between calls with no record.",
+        "Open-ended 'let me know when you'd like to continue,' which stalls the deal."
+      ],
+      drill: [
+        "What three things should a post-call recap email contain?",
+        "Why does the written recap prevent a deal from drifting?",
+        "What makes the next step in a recap effective?"
+      ]
+    },
+
+    /* -- c72: Closer refund prevention -- */
+    {
+      id: "cv72",
+      title: "Closer — Setting Realistic Expectations",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "buyer", text: "If I sign today, how fast will this actually be running? I need it by the end of the month." },
+        { speaker: "rep", text: "I want to be straight with you rather than oversell. Realistically, the setup takes about three weeks with your team's involvement, and the full impact builds over the first month. What I can commit to is a clear milestone plan — you'll see the consolidation working within the first two weeks, even if it's not fully optimized by month-end. If end of month is the hard deadline, we should talk about how to phase it." }
+      ],
+      analysis: "The closer <strong>sets realistic expectations instead of making a fast promise</strong>. Overselling a timeline creates refund risk — the buyer expects speed, doesn't get it, and the deal comes back. The milestone plan gives the buyer confidence without an unrealistic promise.",
+      do: [
+        "Give a realistic timeline, not the fastest possible promise.",
+        "Commit to a clear milestone plan the buyer can see progress in.",
+        "Offer phasing when the hard deadline doesn't match the realistic timeline."
+      ],
+      dont: [
+        "Overselling the speed to close today — it becomes the refund next month.",
+        "Giving a vague timeline that leaves the buyer guessing and anxious."
+      ],
+      drill: [
+        "Why is a realistic timeline better than the fastest possible promise?",
+        "What does a milestone plan give the buyer that a promise doesn't?",
+        "How do you offer phasing when the deadline doesn't match reality?"
+      ]
+    },
+
+    /* -- c73: Closer stacked objection, price then timing -- */
+    {
+      id: "cv73",
+      title: "Closer — Price, Then Timing",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 4,
+      transcript: [
+        { speaker: "buyer", text: "First, the price is high. And second, even if it weren't, we don't have the bandwidth to implement it right now." },
+        { speaker: "rep", text: "Two things, let me take them in order. On price — the number reflects that we handle setup and adoption, so you're not paying extra for implementation. On timing — you're saying you don't have the bandwidth now. Which is the real blocker: if the timing were fine, would the price still be the issue, or is timing the thing holding you back?" },
+        { speaker: "buyer", text: "Honestly, if we could get it running without pulling my team off other work, the price would be easier to justify." },
+        { speaker: "rep", text: "So timing is the real blocker, and price is secondary once timing is handled. That changes our approach — we can structure the implementation so your team isn't pulled off their work. Would that be worth exploring?" }
+      ],
+      analysis: "The closer handles a <strong>stacked objection</strong> by taking each in order, then testing which is the real blocker. Reframing reveals that timing is the real issue and price is secondary — which re-directs the solution to the actual blocker instead of fighting the wrong one.",
+      do: [
+        "Take stacked objections in order, then test which is the real blocker.",
+        "Ask a clarifying question that reveals the root concern.",
+        "Redirect the solution to the actual blocker once it's identified."
+      ],
+      dont: [
+        "Answering every layer of a stacked objection without finding the root.",
+        "Assuming the first objection stated is the real blocker — often it's not."
+      ],
+      drill: [
+        "How do you handle two objections raised together?",
+        "What question reveals which objection is the real blocker?",
+        "Why redirect to the actual blocker instead of answering all layers?"
+      ]
+    },
+
+    /* -- c74: Closer stall, 'send me info' -- */
+    {
+      id: "cv74",
+      title: "Closer — 'Send Me Some Info'",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "buyer", text: "This is interesting — just send me some information and I'll take a look." },
+        { speaker: "rep", text: "I'd be happy to send it. So I send the right thing — is the info you're most interested in how it works, or what it costs? That'll shape what I send, and it means I don't send you a pile of material to skim." },
+        { speaker: "buyer", text: "Mostly how it works and what it'd take to set up." },
+        { speaker: "rep", text: "Perfect — I'll send a short overview on both, and I'll include the timeline for setup. I'll follow up Thursday to make sure it landed and answer anything the overview raises. Does that work?" }
+      ],
+      analysis: "The closer <strong>complies with the request while steering toward a conversation</strong> — they ask what the buyer actually wants, send exactly that, and set a specific follow-up. Complying without a follow-up turns 'send me info' into a dead end; a set follow-up keeps the deal moving.",
+      do: [
+        "Comply with the request, then ask what specifically they want to know.",
+        "Send exactly that material — not a pile to skim.",
+        "Set a specific follow-up so the deal keeps moving."
+      ],
+      dont: [
+        "Sending a generic info dump and hoping the buyer resurfaces.",
+        "Complying with 'send me info' and ending the conversation with no follow-up."
+      ],
+      drill: [
+        "How do you respond to 'send me some info' without stalling?",
+        "What follow-up keeps a 'send me info' deal moving?",
+        "Why send exactly what the buyer asks for instead of a full deck?"
+      ]
+    },
+
+    /* -- c75: Closer discovery, decision process -- */
+    {
+      id: "cv75",
+      title: "Closer — Understanding the Decision Process",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "rep", text: "Before we go further, I'd like to understand how a decision like this actually gets made on your side. Who's involved, and what does it take for something like this to move forward?" },
+        { speaker: "buyer", text: "It's me, my CFO, and our ops lead — and the CFO will want to see the numbers before anyone commits." },
+        { speaker: "rep", text: "So three people, with the CFO as the gate on the numbers. What's the process that gets all three to a yes — is there a review, a vote, or does one person's yes carry it?" }
+      ],
+      analysis: "The closer maps the <strong>decision process</strong> early — who's involved, what each person needs, and how the yes is reached. Understanding the process lets the closer address each stakeholder's real requirement instead of selling to one person and losing the others.",
+      do: [
+        "Map the decision process early: who's involved and what each person needs.",
+        "Identify the gatekeeper on the numbers (often the CFO).",
+        "Understand how the yes is reached so you can address each requirement."
+      ],
+      dont: [
+        "Selling only to the person on the call and losing the other decision-makers.",
+        "Discovering the decision process only after the proposal is rejected."
+      ],
+      drill: [
+        "Why map the decision process before building the proposal?",
+        "Who are the typical stakeholders in a high-ticket decision?",
+        "How does understanding the 'yes process' change the close?"
+      ]
+    },
+
+    /* -- c76: Closer commitment, micro-commitment -- */
+    {
+      id: "cv76",
+      title: "Closer — Building Commitment Step by Step",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "rep", text: "Priya, before we talk about the full solution — just to check alignment: if the setup could happen in three weeks with your team handling the data side, is that something you'd be comfortable moving forward with?" },
+        { speaker: "buyer", text: "Yes, that timeline works for us." },
+        { speaker: "rep", text: "Good, that's a solid foundation. The next piece — if we're moving forward, the thing your CFO will want is the cost picture. Would it help if I put together the numbers for your team so you have the full picture for the CFO?" }
+      ],
+      analysis: "The closer builds commitment <strong>step by step</strong> — a small alignment check on the timeline, then a next step toward the full commitment. Each micro-commitment lowers the resistance to the larger one, and the close feels like a series of small yes's, not one big leap.",
+      do: [
+        "Get a small alignment commitment first (timeline, not the full deal).",
+        "Build on each yes toward the next step.",
+        "Frame each micro-commitment as a natural next step, not pressure."
+      ],
+      dont: [
+        "Asking for the whole commitment at once, which raises resistance.",
+        "Skipping alignment checks and jumping to the final ask."
+      ],
+      drill: [
+        "What's a micro-commitment you'd ask for before the full close?",
+        "Why does building step-by-step lower resistance?",
+        "How do you frame a small yes without pressure?"
+      ]
+    },
+
+    /* -- c77: Closer demo, not a pitch -- */
+    {
+      id: "cv77",
+      title: "Closer — Demo Built Around the Problem",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "rep", text: "Rather than walk you through everything the product does, let me show you the one thing that matters for your situation: how the consolidation actually works. You said your team spends nine days consolidating — here's how that process changes. Watch this one step." },
+        { speaker: "buyer", text: "That's a lot faster than what we're doing now." },
+        { speaker: "rep", text: "Exactly — and that's the whole point of the demo. Rather than showing every feature, I wanted you to see the specific nine-day process get cut down. Does that match the bottleneck you described?" }
+      ],
+      analysis: "The demo is <strong>built around the buyer's specific problem</strong>, not a feature tour. Showing the one thing that addresses the quantified pain makes the value concrete and keeps the demo focused — a feature tour buries the value the buyer came to see.",
+      do: [
+        "Build the demo around the one thing that solves the buyer's quantified pain.",
+        "Skip the feature tour — show the specific process that changes.",
+        "Confirm the demo matches the bottleneck the buyer described."
+      ],
+      dont: [
+        "Running a generic feature tour that buries the value.",
+        "Showing features the buyer didn't ask about, which dilutes the demo."
+      ],
+      drill: [
+        "How do you decide what to show in a demo?",
+        "Why is a focused demo more persuasive than a feature tour?",
+        "How do you confirm the demo hit the buyer's bottleneck?"
+      ]
+    },
+
+    /* -- c78: Closer follow-up, after silence -- */
+    {
+      id: "cv78",
+      title: "Closer — Re-engaging After Silence",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 3,
+      transcript: [
+        { speaker: "rep", text: "Priya, I sent the overview last week and haven't heard back — I know these weeks get busy, so I wanted to check in rather than assume anything. Is the timing still something you're working through, or has something changed on the reporting side?" },
+        { speaker: "buyer", text: "Actually, the CFO pushed the review back a month, so everything's on hold for now." },
+        { speaker: "rep", text: "That's useful to know. Rather than let this go cold, I'll set a follow-up for the new review date — and if anything shifts again, you can tell me to hold. I'll note the new timeline so we pick up right where we left off." }
+      ],
+      analysis: "The closer re-engages after silence <strong>without pressure and with a real question</strong> — checking the status rather than nudging for a decision. The re-engagement surfaces the reason for the silence (a pushed review) and sets a follow-up tied to the new timeline, keeping the deal alive instead of letting it die.",
+      do: [
+        "Re-engage with a real status question, not a pressure nudge.",
+        "Surface the reason for the silence so you can respond to it.",
+        "Set a follow-up tied to the new timeline and note it for continuity."
+      ],
+      dont: [
+        "Sending repeated nudges with no question, which feels like pressure.",
+        "Dropping the deal after silence instead of checking the status."
+      ],
+      drill: [
+        "How do you re-engage after silence without pressure?",
+        "What question surfaces the reason for the silence?",
+        "How do you keep a deal alive through a delay?"
+      ]
+    },
+
+    /* -- c79: Setter outreach, value touch -- */
+    {
+      id: "cv79",
+      title: "Setter — Value-First Outreach Touch",
+      category: "Setter",
+      role: "setter",
+      tone: "Operations Director",
+      difficulty: 2,
+      transcript: [
+        { speaker: "rep", text: "Hi Priya — Devon from Brightline. I'm not calling to pitch anything. I put together a short breakdown of the three most common reporting bottlenecks teams hit at your stage — thought it might be useful whether or not you ever talk to us. Want me to send it over?" },
+        { speaker: "buyer", text: "Sure, send it — I'll take a look." },
+        { speaker: "rep", text: "Great — I'll send it now. No strings attached, and if it's not relevant, no worries at all. If it sparks anything, I'm easy to reach, and I can hold a quick call if you'd want to dig into any of the three." }
+      ],
+      analysis: "The setter leads with <strong>value, not a pitch</strong> — offering a useful breakdown with no strings. The value touch builds the relationship and gives the buyer a reason to engage that has nothing to do with the setter's need to book. The door to a call stays open without pressure.",
+      do: [
+        "Lead with something useful, not a pitch.",
+        "State the no-strings explicitly — it lowers the defensive wall.",
+        "Leave the door to a call open without pressure."
+      ],
+      dont: [
+        "Leading with the ask and calling the value touch a 'favor' — it reads as a pitch.",
+        "Attaching a condition to the value, which erodes the goodwill."
+      ],
+      drill: [
+        "What's a value-first touch you'd offer a prospect?",
+        "Why does leading with value beat leading with an ask?",
+        "How do you leave the door to a call open without pressure?"
+      ]
+    },
+
+    /* -- c80: Closer closing, assume the sale -- */
+    {
+      id: "cv80",
+      title: "Closer — Close with Assumed Next Step",
+      category: "Closer",
+      role: "closer",
+      tone: "Operations Director",
+      difficulty: 4,
+      transcript: [
+        { speaker: "rep", text: "Priya, we've covered the problem, the outcome you want, and the timeline. The only open piece is getting your CFO the numbers and getting the implementation started. The cleanest path is: I send the full proposal and ROI summary today, you share it with your CFO, and we kick off the setup next week. Does that sequence make sense to you?" },
+        { speaker: "buyer", text: "Yes, that sequence works." },
+        { speaker: "rep", text: "Good. I'll send the proposal and ROI summary this afternoon, and I'll set a kickoff call for next Tuesday at 10. I'll send the invite — if anything in the proposal needs adjusting, you'll have it in writing to react to." }
+      ],
+      analysis: "The closer closes by <strong>assuming the next step is agreed</strong> and spelling out the sequence — not asking 'would you like to proceed,' but laying out what happens next and confirming it makes sense. The assumed-next-step close converts the agreement into a concrete action with a booked date, instead of leaving it open.",
+      do: [
+        "Lay out the exact next sequence, not an open 'would you like to proceed?'",
+        "Assume the next step is agreed and confirm the sequence makes sense.",
+        "Book the concrete next action with a date, so the commitment is locked."
+      ],
+      dont: [
+        "Asking 'would you like to go ahead,' which leaves the deal open to drift.",
+        "Closing without a booked next action, so the yes never converts to action."
+      ],
+      drill: [
+        "What's the difference between assuming the sale and pressuring?",
+        "How do you lay out a closing sequence that the buyer confirms?",
+        "Why book the next action at the close instead of leaving it open?"
+      ]
     }
-  ];
+  ]
 
   /* ---------------- Drill arcade data ---------------- */
 
@@ -4129,6 +5478,263 @@ window.CC = (function () {
           ]
         }
       ]
+    },
+
+    /* -- c4: Setter Role -- */
+    {
+      id: "c4",
+      n: 4,
+      title: "The Setter Role",
+      desc: "What a setter does all day, how the role performs, and the metrics, scripts, and handoffs that make setter-to-closer teams work.",
+      lessons: [
+        {
+          id: "c4l1",
+          title: "Setter Responsibilities and the Daily Grind",
+          minutes: 10,
+          intro: "The setter is the front door of the sales engine — they book the qualified conversations the closer needs to close. Here is what the role actually entails and how a setter's day runs.",
+          sections: [
+            { h: "The setter's core job", p: [
+              "A setter's job is to <strong>generate, qualify, and book</strong> qualified conversations for the closer. They do not close — they create the conditions in which closing happens. The setter's output is a booked, qualified call with a clear brief, not a signed contract.",
+              "Every setter lives on three numbers: <strong>outreach volume</strong> (how many conversations attempted), <strong>meeting bookings</strong> (how many calls actually booked), and <strong>show rate</strong> (how many booked calls the prospect actually shows up to). A setter with high bookings but a terrible show rate is wasting the closer's time."
+            ]},
+            { h: "The setter's daily activities", p: [
+              "A setter's day runs on outbound blocks. The rhythm is: <strong>morning prep</strong> (review the lead list, set the day's booking target, prep the day's messaging) → <strong>outbound blocks</strong> (2-3 focused 60–90 minute blocks of calls, DMs, or emails) → <strong>confirmation sequences</strong> (confirm upcoming calls, reduce no-shows) → <strong>handoff logging</strong> (log every booked call with the three-fact brief for the closer) → <strong>end-of-day review</strong> (check bookings, show rate, prep tomorrow's list).",
+              "The discipline is consistency: the same blocks, the same messaging, the same logging, every day. A setter who improvises the day's plan wastes the energy that should go into the calls."
+            ]},
+            { h: "What a setter does NOT do", p: [
+              "A setter does not pitch the offer deeply, handle complex objections, or negotiate price. Overstepping into closing territory without the closer's role clarity creates confusion — the prospect gets half-qualified, the closer has to re-discover, and the deal stalls.",
+              "The clean boundary: the setter qualifies and books; the closer discovers and closes. A setter who tries to close a deal they don't have the context to close sets the whole team up for a loss."
+            ]},
+            { h: "The qualification bar", p: [
+              "A setter qualifies against a simple bar before booking: <strong>problem</strong> (is there a real, quantified problem?), <strong>authority</strong> (is the person on the call the decision-maker or a strong champion?), and <strong>timeline</strong> (is there a real time window, not 'someday'?).",
+              "If any of the three is missing, the setter either nurtures (sends value, stays in touch for when the window opens) or disqualifies cleanly. Booking a call without a real problem, authority, or timeline wastes the closer's time and the prospect's trust."
+            ]},
+            { h: "The handoff — setter to closer", p: [
+              "The handoff is the setter's most important output. A good handoff carries the <strong>three facts that matter</strong>: the problem (what they're solving), the context (budget, timeline, decision structure), and the next action (what's booked, what's expected).",
+              "The handoff note should let the closer open the call referencing what the setter learned — 'I understand you're looking at Q3 timing and your team's reporting is the main gap' — so the closer sounds prepared from sentence one. A weak handoff ('hot lead, call them') forces the closer to re-discover everything the setter already learned."
+            ]}
+          ],
+          takeaways: [
+            "The setter's job is to generate, qualify, and book qualified calls — not to close.",
+            "Three setter metrics: outreach volume, meeting bookings, and show rate.",
+            "A setter's day runs on prep, outbound blocks, confirmations, handoff logging, and review.",
+            "Setter boundary: qualify and book, never close or negotiate.",
+            "Qualify against problem, authority, and timeline before booking.",
+            "The handoff carries problem, context, and next action — so the closer opens prepared."
+          ],
+          top: [
+            "Booked calls with a clear three-fact handoff every time, no exceptions.",
+            "Protected show rate with confirmation sequences and reminder cadences.",
+            "Disqualified cleanly instead of booking calls without a real problem or timeline."
+          ],
+          rookie: [
+            "Overstepped into closing and left the closer with a half-qualified deal.",
+            "Booked calls with no handoff note, forcing the closer to re-discover everything.",
+            "Ignored show rate and wasted closer time on no-show calls."
+          ]
+        },
+        {
+          id: "c4l2",
+          title: "Setter Performance: Scripts, Cadences, and Show Rate",
+          minutes: 9,
+          intro: "How a setter actually performs the role — the outbound scripts, the follow-up cadences, and the show-rate levers that separate a booked calendar from a full inbox of no-shows.",
+          sections: [
+            { h: "The outbound call script", p: [
+              "A setter's outbound call is short and permission-based. The arc: relevance opener (why <strong>this</strong> prospect) → reason for the call (one sentence) → permission question ('worth 15 minutes?') → if yes, book the call. The setter does not pitch the product on an outbound call — they earn a booked discovery.",
+              "Open with relevance that proves you looked them up: 'I saw your team just expanded into [segment] — that's exactly what we help with.' Then state the reason, ask for permission, and book. If the answer is 'not now,' plant a seed for when the window opens and move on."
+            ]},
+            { h: "The DM and email cadence", p: [
+              "Setters run outbound through multiple channels — calls, DMs, and email. The discipline is <strong>value in every touch</strong>, never a resend. A DM that offers one clear action (a booked time, a yes/no) beats a link dump. An email that adds one new data point beats a 'just following up.'",
+              "The cadence is not about frequency — it's about relevance. Three value-add touches over two weeks beat ten pressure touches in three days. Each touch should give the prospect a reason to reply that has nothing to do with your need to book."
+            ]},
+            { h: "Show rate: the underrated lever", p: [
+              "Show rate — the percentage of booked calls the prospect actually attends — is a setter metric most teams ignore. A booked call that no-shows is a wasted closer slot and a broken promise. The levers: <strong>confirmation sequences</strong> (a confirmation the day before and an hour before), <strong>agenda-setting</strong> (tell them what will happen so they know what they're showing up for), and <strong>calendar friction reduction</strong> (send the invite, make rescheduling easy).",
+              "A setter who protects show rate multiplies the closer's effectiveness. A setter who ignores it wastes the closer's time on calls that never happen."
+            ]},
+            { h: "Handling no-shows and re-engagement", p: [
+              "When a prospect no-shows, the setter's job is to re-engage without damage. The re-engagement is a <strong>reason to rebook</strong>, not a resend: 'I missed you at noon — the two things I wanted to cover are X and Y, and I can hold the same slot tomorrow or find another time.' The reason makes the rebook easy and the relationship intact.",
+              "A no-show is not a lost deal — it's a misaligned appointment. Rebook with a reason, and the deal continues."
+            ]},
+            { h: "Metrics and the setter scorecard", p: [
+              "A setter is judged on: <strong>bookings per day</strong> (volume), <strong>qualification rate</strong> (of attempted conversations, how many were qualified), <strong>show rate</strong> (of booked calls, how many showed), and <strong>handoff quality</strong> (did the closer get a usable brief?). A strong setter hits booking volume without sacrificing qualification quality or handoff discipline.",
+              "The setter scorecard is the mirror that shows where to improve: low volume → more outreach; low qualification → sharper messaging; low show rate → better confirmations; weak handoffs → stricter logging."
+            ]}
+          ],
+          takeaways: [
+            "Outbound calls are short, permission-based, and book a discovery — no pitching.",
+            "Every touch adds value; relevance beats frequency.",
+            "Show rate is a setter lever: confirmations, agenda-setting, low calendar friction.",
+            "Re-engage no-shows with a reason to rebook, not a resend.",
+            "Judge setters on bookings, qualification rate, show rate, and handoff quality."
+          ],
+          top: [
+            "Ran permission-based outbound calls that booked discoveries without pitching.",
+            "Protected show rate with confirmation sequences and agenda-setting.",
+            "Re-engaged no-shows with a clear reason to rebook, keeping the deal alive."
+          ],
+          rookie: [
+            "Pitched the product on outbound calls and burned the permission.",
+            "Sent pressure touches with no value, accelerating the no.",
+            "Ignored no-shows, leaving the deal to die in the inbox."
+          ]
+        }
+      ]
+    },
+
+    /* -- c5: Closer Role -- */
+    {
+      id: "c5",
+      n: 5,
+      title: "The Closer Role",
+      desc: "What a closer owns, how the role performs day to day, and the metrics, cadences, and disciplines that turn a booked call into a signed commitment.",
+      lessons: [
+        {
+          id: "c5l1",
+          title: "Closer Responsibilities and the Daily Grind",
+          minutes: 10,
+          intro: "The closer is the revenue engine — they take a booked, qualified call and drive it to a commitment. Here is what the role owns and how a closer's day actually runs.",
+          sections: [
+            { h: "The closer's core job", p: [
+              "A closer's job is to <strong>discover, qualify, and close</strong> the deals the setter books. They take a qualified conversation and drive it to a paid commitment — through discovery, objection handling, and the close. The closer's output is a signed contract and a booked onboarding, not a booked call.",
+              "The closer lives on three numbers: <strong>close rate</strong> (of qualified calls, how many close), <strong>average deal size</strong> (the ticket value of what's closed), and <strong>refund rate</strong> (how many closed deals come back). A closer with a high close rate and a high refund rate is building a fragile pipeline."
+            ]},
+            { h: "The closer's daily activities", p: [
+              "A closer's day runs on call blocks and pipeline discipline. The rhythm: <strong>morning prep</strong> (review today's booked calls, study each prospect's handoff brief, state the objective for each call) → <strong>call blocks</strong> (2-3 focused 60–90 minute blocks of discovery, demo, or close calls) → <strong>post-call logging</strong> (log the outcome, the agreed next action, and the open question immediately) → <strong>pipeline review</strong> (review the open deals, update stages, set next actions) → <strong>end-of-day review</strong> (check close rate, refund risk, prep tomorrow's calls).",
+              "The discipline is the same as the setter's: the same system, every day. The closer's system is heavier — the calls are longer, the objections are harder, and the logging matters more — but the structure is identical."
+            ]},
+            { h: "What a closer does NOT do", p: [
+              "A closer does not do high-volume outbound prospecting (that's the setter's job), and does not negotiate terms or discounts without the offer owner's authority. Overstepping into prospecting without a setter's brief wastes the closer's high-value time on low-probability conversations.",
+              "The clean boundary: the setter finds and qualifies; the closer discovers and closes. A closer who takes on prospecting is doing low-leverage work that the setter's role was built to handle."
+            ]},
+            { h: "The discovery-to-close arc", p: [
+              "The closer's work follows the call arc from M11: open with a recap of the handoff → discover and quantify the problem → bridge to a tailored offer → handle objections → close with a booked commitment. The close is the conclusion of the arc, not a separate pitch.",
+              "The closer's leverage is in the discovery and objection phases — the close is almost automatic once the problem is quantified, the objections are handled, and the emotional driver is clear."
+            ]},
+            { h: "The post-close handoff", p: [
+              "After closing, the closer hands off to onboarding or the fulfillment team. The handoff carries the <strong>agreed outcome, the commitment terms, and the key context</strong> the fulfillment team needs to deliver. A clean handoff protects the close from refund risk — the buyer's experience starts the moment the deal is signed.",
+              "A close without a clean handoff is a refund waiting to happen. The commitment is the start of the relationship, not the end of the sale."
+            ]}
+          ],
+          takeaways: [
+            "The closer's job is to discover, qualify, and close the deals the setter books.",
+            "Three closer metrics: close rate, average deal size, and refund rate.",
+            "A closer's day runs on prep, call blocks, post-call logging, pipeline review, and review.",
+            "Closer boundary: discover and close, never prospect or negotiate without authority.",
+            "The close is the conclusion of the discovery-to-close arc, not a separate pitch.",
+            "A clean post-close handoff protects the deal from refund risk."
+          ],
+          top: [
+            "Ran a clean discovery-to-close arc on every call, with the close as the natural conclusion.",
+            "Logged every call immediately with the agreed next action and open question.",
+            "Handed off closed deals with clear context, protecting them from refund risk."
+          ],
+          rookie: [
+            "Took on prospecting, wasting high-value closer time on low-probability calls.",
+            "Batched logging and lost the details that stalled the deals.",
+            "Closed without a handoff, setting up the fulfillment team — and the refund — for failure."
+          ]
+        },
+        {
+          id: "c5l2",
+          title: "Closer Performance: Cadences, Metrics, and Pipeline Discipline",
+          minutes: 9,
+          intro: "How a closer actually performs the role — the call cadences, the pipeline discipline, and the metrics that separate a closer who sustains from one who burns out.",
+          sections: [
+            { h: "The discovery and demo cadence", p: [
+              "A closer runs a structured cadence across the deal's life: <strong>discovery call</strong> (quantify the problem) → <strong>demo/second call</strong> (prove the solution against the problem) → <strong>close call</strong> (confirm objections, commit). Between calls, the closer sends a recap with the next step booked — never an open-ended 'let me know.'",
+              "The cadence's discipline is that each call has a clear objective and a booked next step. A deal that drifts between calls with no scheduled next action is a deal that will stall."
+            ]},
+            { h: "Pipeline discipline", p: [
+              "A closer's pipeline is managed in stages with exit criteria (see M13): <strong>Discovery booked → Discovery done → Proposal/demo → Close in progress → Won/Lost</strong>. Each deal has exactly one dated next action. The closer reviews the pipeline daily — advancing deals that meet exit criteria, holding those that don't, and regression the ones that stalled.",
+              "Pipeline discipline is the closer's operating system. A deal with no next action is a deal that will stall; a stage without an exit criterion is a stage that creates false optimism."
+            ]},
+            { h: "The metrics that matter", p: [
+              "A closer is judged on: <strong>close rate</strong> (of qualified calls, how many close), <strong>average deal size</strong> (the ticket value of closed deals), <strong>refund rate</strong> (how many closed deals come back), and <strong>cycle length</strong> (how many calls from first contact to close). A strong closer improves close rate and deal size without inflating refund risk or stretching the cycle.",
+              "The metrics are a mirror, not a target to game. A close rate inflated by disqualifying easy deals is not a real close rate. The honest metrics are the ones that tell you where to improve."
+            ]},
+            { h: "Refund prevention", p: [
+              "Refund rate is the closer's hidden metric — and the one that compounds. A refund isn't just a lost deal; it's a lost reputation, a lost referral, and a lost future opportunity. The levers: <strong>realistic expectations</strong> (don't oversell the outcome), <strong>clean handoffs</strong> (the fulfillment team knows what was promised), and <strong>early checkpoints</strong> (the buyer sees value before the full commitment is locked).",
+              "Refund prevention starts at the close. The closer who sets realistic expectations and hands off cleanly protects the deal long after the contract is signed."
+            ]},
+            { h: "The closer's inner game", p: [
+              "The closer's performance depends on the mindset from M12: resilience to the volume of no's, confidence earned through prep and reps, and the discipline of the daily system. The techniques (discovery, objection handling, close) are the leverage; the mindset is the engine that makes the techniques work under pressure.",
+              "A closer with technique but no mindset burns out. A closer with mindset but no technique has confidence with no leverage. Both are required — the curriculum builds both."
+            ]}
+          ],
+          takeaways: [
+            "Run a structured cadence: discovery → demo → close, each with a booked next step.",
+            "Pipeline stages have exit criteria; every deal has one dated next action.",
+            "Judge on close rate, deal size, refund rate, and cycle length — honestly.",
+            "Refund prevention starts at the close: realistic expectations, clean handoffs, early checkpoints.",
+            "Technique is leverage; mindset is the engine. Both are required."
+          ],
+          top: [
+            "Ran a disciplined cadence with booked next steps between every call.",
+            "Managed the pipeline with stage gates and one dated next action per deal.",
+            "Set realistic expectations at the close, protecting the deal from refund risk."
+          ],
+          rookie: [
+            "Let deals drift between calls with no booked next step, stalling the pipeline.",
+            "Managed the pipeline as labels without exit criteria, creating false optimism.",
+            "Oversold at the close, setting up the fulfillment team — and the refund — for failure."
+          ]
+        }
+      ]
+    },
+
+    /* -- c6: CRM in Practice -- */
+    {
+      id: "c6",
+      n: 6,
+      title: "CRM in Practice: Setters, Closers, and the Team System",
+      desc: "How setters and closers use the CRM together — the team workflow, the shared pipeline, and the data discipline that makes a setter-closer team function as one system.",
+      lessons: [
+        {
+          id: "c6l1",
+          title: "The Team CRM Workflow",
+          minutes: 9,
+          intro: "When a setter and a closer share a CRM, the CRM becomes the team's shared memory. Here's how the team workflow runs and the data discipline that makes it work.",
+          sections: [
+            { h: "The shared pipeline, one owner per deal", p: [
+              "In a setter-closer team, the CRM holds one shared pipeline — every deal has a clear owner at each stage. The setter owns the lead through qualification and booking; the closer owns it from discovery through close. The handoff in the CRM marks the transition: the setter logs the qualified, booked call with the three-fact brief, and the closer picks it up.",
+              "The discipline is ownership clarity: at any moment, every deal in the CRM has exactly one owner responsible for its next action. Ambiguity about who owns a deal is how deals fall through the cracks."
+            ]},
+            { h: "The handoff as a CRM event", p: [
+              "The setter-to-closer handoff is a logged CRM event, not a verbal one. The setter logs the handoff with the three facts (problem, context, next action), and the closer's work begins from that note — not from re-discovery. The CRM note is the handoff, and it should let the closer open the call sounding prepared.",
+              "A verbal handoff that isn't logged in the CRM is a handoff that didn't happen — the closer will re-discover, and the setter's work is wasted."
+            ]},
+            { h: "Shared visibility, personal next actions", p: [
+              "The team shares pipeline visibility — both can see every deal and its stage — but each deal's <strong>next action</strong> has a single owner with a date. Shared visibility prevents duplicate work; clear next-action ownership prevents stalls.",
+              "The rule: visibility is shared, responsibility is owned. You can see the whole pipeline, but you only act on your own next actions."
+            ]},
+            { h: "The daily team rhythm", p: [
+              "The team's daily rhythm is anchored in the CRM: <strong>morning standup</strong> (review the pipeline — bookings for today, deals at risk, stalled deals) → <strong>setter outbound blocks</strong> → <strong>closer call blocks</strong> → <strong>post-call logging</strong> (both log immediately) → <strong>end-of-day pipeline review</strong> (update stages, set tomorrow's next actions).",
+              "The CRM is the record of the team's system. If the team's system is disciplined, the CRM reflects it. If the CRM is messy, the team's system is messy — and the deals will stall."
+            ]},
+            { h: "Data discipline as team culture", p: [
+              "CRM data discipline is a team culture, not an individual chore. When one teammate skips logging, the whole team's pipeline visibility degrades — the setter can't see which leads the closer is working, the closer can't see which booked calls are confirmed. The discipline compounds: clean data from everyone gives everyone accurate visibility.",
+              "The team that treats the CRM as shared infrastructure — and logs religiously — gets a pipeline they can all trust. The team that treats it as a personal chore gets a pipeline full of gaps."
+            ]}
+          ],
+          takeaways: [
+            "One shared pipeline, one owner per deal at each stage.",
+            "The handoff is a logged CRM event — a verbal handoff that isn't logged didn't happen.",
+            "Shared pipeline visibility, personal next-action ownership.",
+            "The team's daily rhythm is anchored in the CRM: standup, blocks, logging, review.",
+            "Data discipline is team culture — clean data from everyone gives everyone accurate visibility."
+          ],
+          top: [
+            "Logged every handoff in the CRM so the closer opened prepared.",
+            "Maintained shared pipeline visibility with clear next-action ownership.",
+            "Treated the CRM as shared infrastructure, logging religiously as a team."
+          ],
+          rookie: [
+            "Relied on verbal handoffs that were never logged, wasting the setter's work.",
+            "Let deals fall through the cracks due to unclear ownership.",
+            "Treated the CRM as a personal chore, degrading the team's pipeline visibility."
+          ]
+        }
+      ]
     }
   ];
 
@@ -4151,6 +5757,6 @@ window.CC = (function () {
     rpPools,
     tips,
     seed,
-    version: 5
+    version: 6
   };
 })();

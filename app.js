@@ -1323,7 +1323,7 @@
         <h2>Welcome back to the desk.</h2>
         <p>${next ? "Pick up where you left off, or run a live objection drill. Everything saves locally — progress, notes, scorecards, and scripts." : "Curriculum complete — keep the streak alive with simulator reps and self-audits."}</p>
         <div class="flex wrap mt-2">
-          ${next ? `<button class="btn btn-primary" data-go="${next.track}/${next.id}">Continue: ${esc(next.title)}</button>` : ""}
+          ${next ? `<button class="btn btn-primary" data-go="${esc(next.track)}/${esc(next.id)}">Continue: ${esc(next.title)}</button>` : ""}
           <button class="btn" data-go="simulator">Run a mock call</button>
           <button class="btn btn-ghost" data-go="analytics">Log a drill</button>
           <button class="btn btn-ghost" data-start-audit>▶ Full audit</button>
@@ -1447,8 +1447,8 @@
           <div class="progress"><i style="width:${pct}%"></i></div>
           <div class="lesson-list">
             ${m.lessons.map(l => `
-              <button class="lesson-row ${done[l.id] ? "done" : ""}" data-lesson="${l.id}">
-                <span class="lesson-check" data-check="${l.id}" role="checkbox" aria-checked="${done[l.id] ? "true" : "false"}" tabindex="0">✓</span>
+              <button class="lesson-row ${done[l.id] ? "done" : ""}" data-lesson="${esc(l.id)}">
+                <span class="lesson-check" data-check="${esc(l.id)}" role="checkbox" aria-checked="${done[l.id] ? "true" : "false"}" tabindex="0">✓</span>
                 <span class="grow">
                   <span class="strong">${esc(l.title)}</span>
                   <span class="tiny muted" style="display:block">${l.minutes} min read</span>
@@ -1493,8 +1493,8 @@
           <div class="progress"><i style="width:${pct}%"></i></div>
           <div class="lesson-list">
             ${u.lessons.map(l => `
-              <button class="lesson-row ${done[l.id] ? "done" : ""}" data-lesson="${l.id}">
-                <span class="lesson-check" data-check="${l.id}" role="checkbox" aria-checked="${done[l.id] ? "true" : "false"}" tabindex="0">✓</span>
+              <button class="lesson-row ${done[l.id] ? "done" : ""}" data-lesson="${esc(l.id)}">
+                <span class="lesson-check" data-check="${esc(l.id)}" role="checkbox" aria-checked="${done[l.id] ? "true" : "false"}" tabindex="0">✓</span>
                 <span class="grow">
                   <span class="strong">${esc(l.title)}</span>
                   <span class="tiny muted" style="display:block">${l.minutes} min read</span>
@@ -1528,7 +1528,7 @@
         ${trackBadge}
         <span class="tiny muted">${l.minutes} min</span>
       </div>
-      <button class="btn btn-sm btn-ghost" data-go="${track}">← ${isCareer ? "Career track" : "All modules"}</button>
+      <button class="btn btn-sm btn-ghost" data-go="${esc(track)}">← ${isCareer ? "Career track" : "All modules"}</button>
     </div>
 
     <div class="card">
@@ -1565,16 +1565,16 @@
           <label class="strong small" for="lesson-note">Your notes</label>
           <span class="tiny muted" id="note-status">Auto-saves locally</span>
         </div>
-        <textarea id="lesson-note" data-lesson-note="${l.id}" rows="4" placeholder="Phrases to try, questions to add, things to re-watch…">${esc(notes[l.id] || "")}</textarea>
+        <textarea id="lesson-note" data-lesson-note="${esc(l.id)}" rows="4" placeholder="Phrases to try, questions to add, things to re-watch…">${esc(notes[l.id] || "")}</textarea>
       </div>
 
       <div class="flex-between wrap mt-3">
-        <button class="btn ${done[l.id] ? "" : "btn-primary"}" id="toggle-complete" data-id="${l.id}">
+        <button class="btn ${done[l.id] ? "" : "btn-primary"}" id="toggle-complete" data-id="${esc(l.id)}">
           ${done[l.id] ? "✓ Completed — mark incomplete" : "Mark lesson complete"}
         </button>
         <div class="flex">
-          ${prev ? `<button class="btn btn-sm" data-go="${track}/${prev.id}">← ${esc(prev.title)}</button>` : ""}
-          ${nextL ? `<button class="btn btn-sm btn-primary" data-go="${track}/${nextL.id}">${esc(nextL.title)} →</button>` : ""}
+          ${prev ? `<button class="btn btn-sm" data-go="${esc(track)}/${esc(prev.id)}">← ${esc(prev.title)}</button>` : ""}
+          ${nextL ? `<button class="btn btn-sm btn-primary" data-go="${esc(track)}/${esc(nextL.id)}">${esc(nextL.title)} →</button>` : ""}
         </div>
       </div>
     </div>`;
@@ -1612,7 +1612,7 @@
           <div class="tiny muted">${esc(s.persona)}</div>
           <div class="flex-between mt-1">
             <span class="tiny muted">${attempts} attempt${attempts === 1 ? "" : "s"}</span>
-            <button class="btn btn-sm btn-primary" data-go="simulator/${s.id}">Start call →</button>
+            <button class="btn btn-sm btn-primary" data-go="simulator/${esc(s.id)}">Start call →</button>
           </div>
         </div>`;
       }).join("")}
@@ -1632,7 +1632,7 @@
               <td>${esc(r.scenarioName || r.scenarioId)}</td>
               <td><strong>${r.score}</strong> <span class="grade-pill ${esc(r.grade || gradeFor(r.score))}">${esc(r.grade || gradeFor(r.score))}</span></td>
               <td>${r.isolated || 0}</td>
-              <td><button class="btn btn-sm btn-ghost" data-go="review/${r.id}">▶ Review</button></td>
+              <td><button class="btn btn-sm btn-ghost" data-go="review/${esc(r.id)}">▶ Review</button></td>
             </tr>`).join("")}
         </tbody>
       </table>
@@ -1686,7 +1686,7 @@
         </div>
 
         <div class="flex wrap mt-3">
-          <button class="btn btn-primary btn-lg" id="begin-call" data-sc="${sc.id}">${canResume ? "Resume call" : "Begin call"}</button>
+          <button class="btn btn-primary btn-lg" id="begin-call" data-sc="${esc(sc.id)}">${canResume ? "Resume call" : "Begin call"}</button>
           ${canResume ? `<button class="btn btn-ghost" id="abandon-call">Abandon attempt</button>` : ""}
         </div>
         <p class="tiny muted mt-2">Scoring: Discovery Depth · Tone &amp; Control · Objection Isolation → live Call Readiness Score and Estimated Close Probability.</p>
@@ -1878,7 +1878,7 @@
       </div>
 
       <div class="flex wrap mt-3">
-        <button class="btn btn-primary" id="run-again" data-sc="${sc.id}">Run this scenario again</button>
+        <button class="btn btn-primary" id="run-again" data-sc="${esc(sc.id)}">Run this scenario again</button>
         <button class="btn" data-go="simulator">Try another prospect</button>
         <button class="btn btn-ghost" data-go="analytics">Open analytics</button>
       </div>
@@ -1982,8 +1982,41 @@
     <div id="playbook-body">${playbookTab === "questions" ? questionsPanel() : playbookTab === "objections" ? objectionsPanel() : playbookTab === "glossary" ? glossaryPanel() : playbookTab === "conversations" ? conversationsPanel() : scriptsPanel()}</div>`;
   }
 
+  function convLines(cv) {
+    // Normalize both conversation shapes to {w,t,note} lines.
+    // Old shape: { lines:[{w,t,note}] }. New shape: { transcript:[{speaker,text}] }.
+    if (cv.transcript) {
+      return cv.transcript.map(ln => {
+        const w = ln.speaker === "rep" ? "c" : "p";
+        return { w: w, t: ln.text, note: ln.speakerNote || "" };
+      });
+    }
+    return cv.lines || [];
+  }
+  function convMeta(cv) {
+    // Normalize meta for cards/search/copy across both shapes.
+    if (cv.transcript) {
+      return {
+        channel: (cv.role || "Remote call") + " · " + (cv.tone || ""),
+        offer: (cv.role ? cv.role + " role" : ""),
+        take: cv.analysis || "",
+        do: cv.do || [],
+        dont: cv.dont || [],
+        drill: cv.drill || []
+      };
+    }
+    return {
+      channel: cv.channel || "",
+      offer: cv.offer || "",
+      take: cv.take || "",
+      do: [],
+      dont: [],
+      drill: []
+    };
+  }
   function conversationBody(cv, shadowMode) {
-    const lines = cv.lines || [];
+    const lines = convLines(cv);
+    const meta = convMeta(cv);
     if (shadowMode) {
       // shadow drill: prospect lines visible, closer lines hidden until revealed
       const idx = shadow ? shadow.idx : 0;
@@ -1992,11 +2025,11 @@
       return `
       <div class="shadow-box">
         <div class="flex-between wrap mb-1">
-          <span class="tiny muted">Line ${idx + 1}/${lines.length} · ${isCloser ? "YOUR line — say it aloud first" : "Prospect — respond aloud, then advance"}</span>
+          <span class="tiny muted">Line ${idx + 1}/${lines.length} · ${isCloser ? "YOUR line (rep) — say it aloud first" : "Prospect — respond aloud, then advance"}</span>
           <span class="tiny muted">${shadow ? Math.round(((idx) / lines.length) * 100) : 0}% through</span>
         </div>
         <div class="conv-line p"><span class="conv-who">${isCloser ? "You (last closer line)" : (ln.w === "d" ? "Third party" : "Prospect")}</span>${esc(ln.t)}</div>
-        ${isCloser ? `<div class="conv-line c revealed"><span class="conv-who">Model</span>${esc(ln.t)}</div>` : ""}
+        ${isCloser ? `<div class="conv-line c revealed"><span class="conv-who">Model reply</span>${esc(ln.t)}</div>` : ""}
         ${ln.note ? `<div class="conv-note">💡 ${esc(ln.note)}</div>` : ""}
         <div class="flex wrap mt-2">
           <button class="btn btn-sm" data-shadow-prev ${idx === 0 ? "disabled" : ""} type="button">← Back</button>
@@ -2009,20 +2042,27 @@
         <p class="tiny muted mt-1">Shadowing = read the prospect's line aloud, improvise your reply, then reveal the model. This is active recall — the closest thing to live reps without a partner.</p>
       </div>`;
     }
+    const whoMap = { c: "Closer", d: "Third party", p: "Prospect" };
+    const thread = lines.map(ln => {
+      const who = whoMap[ln.w] || "Prospect";
+      return `<div class="conv-line ${ln.w}"><span class="conv-who">${who}</span>${esc(ln.t)}</div>${ln.note ? `<div class="conv-note">💡 ${esc(ln.note)}</div>` : ""}`;
+    }).join("");
+    const extras = (meta.do.length || meta.dont.length || meta.drill.length) ? `
+    <div class="conv-extras">
+      ${meta.do.length ? `<div class="conv-extra"><strong>✓ Do:</strong><ul>${meta.do.map(d => `<li>${esc(d)}</li>`).join("")}</ul></div>` : ""}
+      ${meta.dont.length ? `<div class="conv-extra"><strong>✗ Don't:</strong><ul>${meta.dont.map(d => `<li>${esc(d)}</li>`).join("")}</ul></div>` : ""}
+      ${meta.drill.length ? `<div class="conv-extra"><strong>🎤 Drill aloud:</strong><ul>${meta.drill.map(d => `<li>${esc(d)}</li>`).join("")}</ul></div>` : ""}
+    </div>` : "";
     return `
-    <div class="conv-thread">
-      ${lines.map(ln => {
-        const who = ln.w === "c" ? "Closer" : (ln.w === "d" ? "Third party" : "Prospect");
-        return `<div class="conv-line ${ln.w}"><span class="conv-who">${who}</span>${esc(ln.t)}</div>${ln.note ? `<div class="conv-note">💡 ${esc(ln.note)}</div>` : ""}`;
-      }).join("")}
-    </div>
-    <p class="small takeaway"><strong>Coach's takeaway:</strong> ${esc(cv.take)}</p>`;
+    <div class="conv-thread">${thread}</div>
+    <p class="small takeaway"><strong>Coach's takeaway:</strong> ${esc(meta.take)}</p>
+    ${extras}`;
   }
 
   function conversationsPanel() {
     const cats = ["All"].concat(Array.from(new Set((CC.conversations || []).map(c => c.category))).sort());
     const s = convSearch.toLowerCase();
-    const list = (CC.conversations || []).filter(c => (convCat === "All" || c.category === convCat) && (!s || c.title.toLowerCase().includes(s) || c.take.toLowerCase().includes(s) || (c.offer || "").toLowerCase().includes(s)));
+    const list = (CC.conversations || []).filter(c => (convCat === "All" || c.category === convCat) && (!s || c.title.toLowerCase().includes(s) || convMeta(c).take.toLowerCase().includes(s) || (convMeta(c).offer || "").toLowerCase().includes(s) || (c.role || "").toLowerCase().includes(s)));
     if (shadow) {
       const sc = (CC.conversations || []).find(c => c.id === shadow.cvId);
       if (sc) {
@@ -2047,19 +2087,19 @@
       return `
       <div class="card conv-card mb-2">
         <div class="flex-between wrap">
-          <button class="conv-head" data-conv-toggle="${cv.id}" type="button" style="background:none;border:0;text-align:left;cursor:pointer;color:inherit;font:inherit;padding:0;flex:1;min-width:220px">
+          <button class="conv-head" data-conv-toggle="${esc(cv.id)}" type="button" style="background:none;border:0;text-align:left;cursor:pointer;color:inherit;font:inherit;padding:0;flex:1;min-width:220px">
             <strong>${esc(cv.title)}</strong>
-            <span class="tiny muted" style="display:block;margin-top:3px">${esc(cv.channel)} · ${esc(cv.offer || "")} · ${(cv.lines || []).length} lines</span>
+            <span class="tiny muted" style="display:block;margin-top:3px">${esc(convMeta(cv).channel)} · ${(convLines(cv).length)} lines</span>
           </button>
           <div class="flex">
             <span class="badge blue">${esc(cv.category)}</span>
-            ${open ? `<button class="btn btn-sm btn-primary" data-shadow-start="${cv.id}" type="button">▶ Shadow drill</button>
-            <button class="btn btn-sm btn-ghost conv-copy" data-cv="${cv.id}" type="button">📋 Copy</button>
-            <button class="btn btn-sm btn-ghost" data-conv-toggle="${cv.id}" type="button">Collapse</button>`
-            : `<button class="btn btn-sm" data-conv-toggle="${cv.id}" type="button">Read ▾</button>`}
+            ${open ? `<button class="btn btn-sm btn-primary" data-shadow-start="${esc(cv.id)}" type="button">▶ Shadow drill</button>
+            <button class="btn btn-sm btn-ghost conv-copy" data-cv="${esc(cv.id)}" type="button">📋 Copy</button>
+            <button class="btn btn-sm btn-ghost" data-conv-toggle="${esc(cv.id)}" type="button">Collapse</button>`
+            : `<button class="btn btn-sm" data-conv-toggle="${esc(cv.id)}" type="button">Read ▾</button>`}
           </div>
         </div>
-        ${open ? `<div class="mt-2">${conversationBody(cv, false)}</div>` : `<p class="tiny muted" style="margin:8px 0 0">${esc(cv.take)}</p>`}
+        ${open ? `<div class="mt-2">${conversationBody(cv, false)}</div>` : `<p class="tiny muted" style="margin:8px 0 0">${esc(convMeta(cv).take)}</p>`}
       </div>`;
     }).join("") : `<div class="empty"><strong>No conversations match</strong>Try another category or search term.</div>`}`;
   }
@@ -2126,8 +2166,8 @@
             <h3 style="display:inline;margin-left:8px">${esc(o.label)}</h3>
           </div>
           <div class="flex">
-            ${isCustom ? `<button class="btn btn-sm btn-ghost edit-obj" data-id="${o.id}">Edit</button>
-            <button class="btn btn-sm btn-danger del-obj" data-id="${o.id}">Delete</button>` : ""}
+            ${isCustom ? `<button class="btn btn-sm btn-ghost edit-obj" data-id="${esc(o.id)}">Edit</button>
+            <button class="btn btn-sm btn-danger del-obj" data-id="${esc(o.id)}">Delete</button>` : ""}
           </div>
         </div>
         <div class="small muted">Objection: ${esc(o.objection)}</div>
@@ -2216,7 +2256,7 @@
         <input type="search" id="script-search" placeholder="Search scripts…" value="${esc(scriptSearch)}" class="mb-2" />
         <div class="script-list">
           ${list.length ? list.map(x => `
-            <button class="script-item ${sel && x.id === sel.id ? "active" : ""}" data-script="${x.id}">
+            <button class="script-item ${sel && x.id === sel.id ? "active" : ""}" data-script="${esc(x.id)}">
               <strong>${esc(x.name)}</strong>
               <small>${x.builtin ? "Starter template" : "Custom"} · ${x.body.length} chars</small>
             </button>`).join("") : `<div class="empty">No scripts match.</div>`}
@@ -2248,9 +2288,9 @@
           <div class="preview-box" id="script-preview">${preview}</div>
         </div>
         <div class="flex wrap">
-          <button class="btn btn-primary" id="save-script" data-id="${sel.id}">Save script</button>
+          <button class="btn btn-primary" id="save-script" data-id="${esc(sel.id)}">Save script</button>
           ${sel.builtin ? `<span class="tiny muted" style="align-self:center">Starters can be edited after saving a copy — use New script.</span>` :
-            `<button class="btn btn-danger" id="delete-script" data-id="${sel.id}">Delete</button>`}
+            `<button class="btn btn-danger" id="delete-script" data-id="${esc(sel.id)}">Delete</button>`}
         </div>` : `<div class="empty"><strong>No script selected</strong>Create one with “New script”.</div>`}
       </div>
     </div>`;
@@ -2281,14 +2321,14 @@
         ${entries.slice(0, 8).map(e => {
           const heat = e.count >= 5 ? "var(--red)" : e.count >= 3 ? "var(--amber)" : "var(--text-2)";
           return `
-          <div class="drill-item" data-weak="${e.card.id}">
+          <div class="drill-item" data-weak="${esc(e.card.id)}">
             <div class="drill-main">
               <strong>${esc(e.card.label)}</strong>
               <div class="drill-meta tiny">“${esc(e.card.objection)}”</div>
             </div>
             <div class="reps-count" style="color:${heat}">${e.count}× miss</div>
             <div class="flex" style="flex-direction:column;gap:6px">
-              <button class="btn btn-sm btn-primary" data-weak-drill="${e.card.id}" type="button">Drill now</button>
+              <button class="btn btn-sm btn-primary" data-weak-drill="${esc(e.card.id)}" type="button">Drill now</button>
             </div>
           </div>`;
         }).join("")}
@@ -2425,7 +2465,7 @@
                   <td><span class="grade-pill ${esc(r.grade)}">${esc(r.grade)}</span></td>
                   <td>${r.avg.toFixed(1)}</td>
                   <td class="tiny" style="max-width:220px">${esc(r.notes || "—")}</td>
-                  <td><button class="btn btn-sm btn-ghost del-sc" data-id="${r.id}">✕</button></td>
+                  <td><button class="btn btn-sm btn-ghost del-sc" data-id="${esc(r.id)}">✕</button></td>
                 </tr>`).join("")}
             </tbody>
           </table>
@@ -2501,7 +2541,7 @@
           ${drills.length ? drills.map(d => {
         const pct = Math.min(100, Math.round((d.reps / Math.max(1, d.target)) * 100));
         return `
-            <div class="drill-item" data-drill="${d.id}">
+            <div class="drill-item" data-drill="${esc(d.id)}">
               <div class="drill-main">
                 <strong>${esc(d.name)}</strong>
                 <div class="drill-meta">${esc(d.focus)}${d.notes ? " · " + esc(d.notes) : ""} · updated ${d.updated ? fmtWhen(d.updated) : "—"}</div>
@@ -2509,8 +2549,8 @@
               </div>
               <div class="reps-count">${d.reps}/${d.target}</div>
               <div class="flex" style="flex-direction:column;gap:6px">
-                <button class="btn btn-sm btn-primary rep-plus" data-id="${d.id}">+1 rep</button>
-                <button class="btn btn-sm btn-ghost del-drill" data-id="${d.id}">Delete</button>
+                <button class="btn btn-sm btn-primary rep-plus" data-id="${esc(d.id)}">+1 rep</button>
+                <button class="btn btn-sm btn-ghost del-drill" data-id="${esc(d.id)}">Delete</button>
               </div>
             </div>`;
       }).join("") : `<div class="empty"><strong>No custom drills yet</strong>Add one on the left — e.g. a 90-second agenda frame.</div>`}
@@ -2532,7 +2572,7 @@
                   <td>${esc(s.focus)}</td>
                   <td>${s.minutes}</td>
                   <td class="tiny">${esc(s.notes || "—")}</td>
-                  <td><button class="btn btn-sm btn-ghost del-sess" data-id="${s.id}">✕</button></td>
+                  <td><button class="btn btn-sm btn-ghost del-sess" data-id="${esc(s.id)}">✕</button></td>
                 </tr>`).join("")}
             </tbody>
           </table>
@@ -2683,9 +2723,10 @@
       $$(".conv-copy").forEach(b => b.addEventListener("click", async () => {
         const cv = (CC.conversations || []).find(c => c.id === b.dataset.cv);
         if (!cv) return;
-        const txt = "SAMPLE CONVERSATION — " + cv.title + "\n(" + cv.category + " · " + cv.channel + (cv.offer ? " · " + cv.offer : "") + ")\n\n" +
-          (cv.lines || []).map(l => (l.w === "c" ? "CLOSER: " : (l.w === "d" ? "THIRD PARTY: " : "PROSPECT: ")) + l.t).join("\n\n") +
-          "\n\nCOACH'S TAKEAWAY: " + cv.take;
+        const m = convMeta(cv);
+        const txt = "SAMPLE CONVERSATION — " + cv.title + "\n(" + cv.category + " · " + m.channel + (m.offer ? " · " + m.offer : "") + ")\n\n" +
+          convLines(cv).map(l => (l.w === "c" ? "CLOSER: " : (l.w === "d" ? "THIRD PARTY: " : "PROSPECT: ")) + l.t).join("\n\n") +
+          "\n\nCOACH'S TAKEAWAY: " + m.take;
         try { await navigator.clipboard.writeText(txt); toast("Conversation copied"); } catch (e) { toast("Copy blocked by browser", "err"); }
       }));
       $$("[data-shadow-start]").forEach(b => b.addEventListener("click", () => { shadow = { cvId: b.dataset.shadowStart, idx: 0 }; render(); }));
